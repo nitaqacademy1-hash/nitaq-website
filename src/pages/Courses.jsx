@@ -150,8 +150,8 @@ const allCourses = [
   },
   {
     id: 'kids-robotics',
-    category: 'testprep',
-    categoryLabel: 'Young Innovators',
+    category: 'professional',
+    categoryLabel: 'Tech & Digital',
     title: 'AI & Robotics for Kids',
     badge: 'Future Tech · Hands-On',
     mode: 'Classroom Lab',

@@ -48,7 +48,8 @@ export const primaryNavigation = [
         item('/ai-course', 'AI & Machine Learning', 'الذكاء الاصطناعي'), item('/cybersecurity-course-sharjah', 'Cybersecurity', 'الأمن السيبراني'),
         item('/software-engineering-diploma-sharjah', 'Software Engineering', 'هندسة البرمجيات'), item('/power-bi-excel', 'Power BI & Excel', 'Power BI و Excel'),
         item('/courses/professional-digital-marketing-course-sharjah-uae', 'Digital Marketing', 'التسويق الرقمي'),
-        item('/data-management', 'Data Management', 'إدارة البيانات')
+        item('/data-management', 'Data Management', 'إدارة البيانات'),
+        item('/ai-robotics-kids', 'AI & Robotics for Kids', 'الروبوت للأطفال')
       ] },
       { label: { en: 'Business & HR', ar: 'الأعمال والموارد البشرية' }, links: [
         item('/corporate-trainings', 'Corporate Training', 'التدريب المؤسسي'), item('/chrm', 'CHRM', 'CHRM'),
@@ -59,7 +60,6 @@ export const primaryNavigation = [
       { label: { en: 'Other preparation', ar: 'اختبارات وبرامج أخرى' }, links: [
         item('/gmat-preparation', 'GMAT', 'GMAT'), item('/gre-preparation', 'GRE', 'GRE'),
         item('/foundation-jee-neet', 'JEE / NEET Foundation', 'التأسيس JEE / NEET'),
-        item('/ai-robotics-kids', 'AI & Robotics for Kids', 'الروبوت للأطفال'),
         item('/test-preparations', 'All test preparation', 'جميع اختبارات القبول'), item('/courses', 'All courses', 'جميع الدورات')
       ] }
     ]

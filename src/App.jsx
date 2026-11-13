@@ -5,6 +5,7 @@ import { useLanguage } from './i18n/context';
 import { stripLangPrefix } from './i18n/config';
 import Header from './components/Header';
 import PageExperience from './components/PageExperience';
+import LeadPopupModal from './components/LeadPopupModal';
 import Home from './pages/Home';
 import Footer from './components/Footer';
 const About = lazy(() => import('./pages/About'));
@@ -141,6 +142,7 @@ const CounselorsOrientationThankYou = lazy(() => import('./pages/webinar/Counsel
 function AppContent() {
   return (
     <LanguageProvider>
+      <LeadPopupModal />
       <Suspense fallback={<div style={{ minHeight: '100vh' }} aria-busy="true" />}>
         <Routes>
           {/* ── Admin Portal (no site header/footer) ──────────────────── */}
