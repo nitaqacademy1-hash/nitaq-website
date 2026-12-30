@@ -21,7 +21,7 @@ const SatGrammarRulesGuide = () => {
     {
       category: 'punctuation',
       title: '1. Semicolons & Periods are Grammatically Identical',
-      rule: 'A semicolon (;) and a period (.) both separate two independent clauses (complete sentences). If two answer choices only differ by a period vs. a semicolon, both are wrong.',
+      rule: 'A semicolon (;) and a period (.) both separate two independent clauses (complete sentences). Check that both sides are independent clauses. Evaluate capitalization, meaning and the complete sentence rather than relying on an elimination shortcut.',
       example: 'Incorrect: The test is adaptive, it adjusts based on Module 1 performance.\nCorrect: The test is adaptive; it adjusts based on Module 1 performance.\nAlso Correct: The test is adaptive. It adjusts based on Module 1 performance.',
       tip: 'Formula: [Independent Clause] ; [Independent Clause]. Never use a comma alone to connect two full sentences (Comma Splice).'
     },
@@ -29,14 +29,14 @@ const SatGrammarRulesGuide = () => {
       category: 'punctuation',
       title: '2. The Colon (:) Requires an Independent Clause First',
       rule: 'Whatever comes BEFORE a colon MUST be a complete standalone sentence. What follows can be an explanation, list, or single emphasizing word.',
-      example: 'Incorrect: The student mastered three key skills: Desmos, grammar, and pacing.\nWait—"The student mastered three key skills" is an independent clause, so this is CORRECT!\nIncorrect: The student mastered: Desmos, grammar, and pacing. (Never put a colon directly after a verb or preposition).',
+      example: 'Correct: The student mastered three key skills: Desmos, grammar, and pacing.\nIncorrect: The student mastered: Desmos, grammar, and pacing. (Do not place a colon between a verb and its object).',
       tip: 'Test: Read the sentence up to the colon. If it could end with a period, the colon is permitted.'
     },
     {
       category: 'punctuation',
       title: '3. Dashes (—) Work in Pairs or as an Emphatic Colon',
       rule: 'A pair of em-dashes functions like parentheses for non-essential clauses. A single em-dash functions like a colon.',
-      example: 'Example (Pair): Two students—Amina and Omar—scored above 1500 on their first attempt.\nExample (Single): Nitaq Academy focuses on one primary metric—demonstrated score growth.',
+      example: 'Example (Pair): Two students—Amina and Omar—studied together before the exam.\nExample (Single): Nitaq Academy focuses on one primary metric—demonstrated score growth.',
       tip: 'If an em-dash opens a parenthetical remark, it MUST close with an em-dash, not a comma.'
     },
     {
@@ -87,11 +87,11 @@ const SatGrammarRulesGuide = () => {
     },
     {
       question: "What are the most tested grammar rules on the Digital SAT?",
-      answer: "The three most frequently tested areas on the Digital SAT are: 1) Clause boundaries (semicolons, colons, comma splices), 2) Subject-verb agreement with intervening prepositional phrases, and 3) Dangling modifiers. Mastering these three rules alone can raise your Reading & Writing score by 50 to 80 points."
+      answer: "The three most frequently tested areas on the Digital SAT are: 1) Clause boundaries (semicolons, colons, comma splices), 2) Subject-verb agreement with intervening prepositional phrases, and 3) Dangling modifiers. Practising these rules can help improve accuracy, but score gains vary by student."
     },
     {
       question: "How does the Digital SAT test grammar differently than the old paper SAT?",
-      answer: "On the paper SAT, grammar was tested in long multi-paragraph essays. On the Digital SAT, each question is a standalone short paragraph of 25 to 50 words. You answer one question per passage, allowing you to quickly isolate sentence boundaries and modifier placement without losing context."
+      answer: "The previous paper SAT Writing and Language section grouped questions around longer passages. On the Digital SAT, each question is a standalone short paragraph of 25 to 50 words. You answer one question per passage, allowing you to quickly isolate sentence boundaries and modifier placement without losing context."
     },
     {
       question: "What is the difference between a colon (:) and a semicolon (;)?",
@@ -99,13 +99,17 @@ const SatGrammarRulesGuide = () => {
     },
     {
       question: "How can I improve my SAT Reading & Writing score above 700?",
-      answer: "To score 700+, you must achieve 100% accuracy on all Standard English Conventions questions (grammar is free points). You then need systematic strategies for rhetorical synthesis (bullet-point notes questions) and vocabulary in context. At Nitaq Academy in Sharjah, we conduct targeted grammar drills until pattern recognition becomes automatic."
+      answer: "To work toward a higher score, build accuracy across all Reading and Writing domains and use full-length practice tests to evaluate progress. You then need systematic strategies for rhetorical synthesis (bullet-point notes questions) and vocabulary in context. At Nitaq Academy in Sharjah, we conduct targeted grammar drills until pattern recognition becomes automatic."
     }
   ];
 
   return (
     <main className="article-details-page">
-      <SEO />
+      <SEO
+        title="How to Study for SAT English: Grammar Rules & Practice | Nitaq Academy"
+        description="Learn how to study for Digital SAT English with a step-by-step Reading and Writing plan, grammar examples, punctuation rules and practice resources."
+        faqSchema={faqs}
+      />
 
       {/* Breadcrumb Navigation */}
       <div className="breadcrumb-wrapper">
@@ -129,10 +133,10 @@ const SatGrammarRulesGuide = () => {
               <Sparkles size={14} /> Official SAT Reading &amp; Writing Blueprint
             </span>
             <h1 style={{ fontSize: 'clamp(2rem, 4vw, 2.85rem)', lineHeight: 1.25, marginTop: '12px', marginBottom: '16px' }}>
-              SAT Grammar Rules: The Complete Digital SAT Reading &amp; Writing Guide (2026)
+              How to Study for SAT English: Grammar Rules &amp; Reading and Writing Practice
             </h1>
             <p className="lead-text" style={{ fontSize: '1.15rem', color: '#475569', lineHeight: 1.7 }}>
-              Master the official Standard English Conventions tested on the Digital SAT. Learn the clause boundary formulas, modifier rules, punctuation shortcuts, and transition frameworks to help target 750+ on the Reading &amp; Writing section.
+              Prepare for Digital SAT Reading and Writing by learning grammar rules, practising short passages and reviewing mistakes. Start with the study plan below, then work through the punctuation, agreement, modifier and transition examples.
             </p>
 
             <div className="article-meta" style={{ display: 'flex', flexWrap: 'wrap', gap: '18px', marginTop: '24px', alignItems: 'center' }}>
@@ -173,10 +177,23 @@ const SatGrammarRulesGuide = () => {
 
           <div className="article-content" style={{ maxWidth: '900px', margin: '0 auto', fontSize: '1.05rem', lineHeight: 1.8, color: '#334155' }}>
             
-            {/* Why Grammar is Your Highest-ROI Score Hack */}
+            {/* Study plan for SAT English */}
+            <section style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '16px', padding: '30px', marginBottom: '45px' }}>
+              <h2 style={{ fontSize: '1.45rem', color: '#14532d', marginBottom: '12px' }}>How to study for SAT English in four weeks</h2>
+              <p>Use this sample study plan for Digital SAT Reading and Writing. Adjust your pace based on your starting score and test date.</p>
+              <ol style={{ paddingLeft: '22px', margin: '16px 0', lineHeight: 1.85 }}>
+                <li><strong>Week 1 — Diagnose weaknesses.</strong> Take a practice test and group missed questions by skill: Information and Ideas, Craft and Structure, Expression of Ideas, and Standard English Conventions.</li>
+                <li><strong>Week 2 — Learn grammar and punctuation.</strong> Practise sentence boundaries, agreement, modifiers and parallel structure. Explain why each wrong option is incorrect.</li>
+                <li><strong>Week 3 — Practise reading and rhetorical skills.</strong> Work on words in context, inference, transitions and rhetorical synthesis. Keep a short error log.</li>
+                <li><strong>Week 4 — Apply the skills under timed conditions.</strong> Take another practice test, compare your results, and revisit recurring mistakes rather than simply memorising answers.</li>
+              </ol>
+              <p>For exam-format practice, use the <a href="https://bluebook.collegeboard.org/">official Bluebook app</a>. For a starting-point assessment or guided practice in Sharjah, explore Nitaq Academy’s <Link to="/sat/diagnostic">SAT diagnostic assessment</Link> and <Link to="/sat-preparation-sharjah">SAT preparation classes in Sharjah</Link>.</p>
+            </section>
+
+            {/* Grammar foundations */}
             <section style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '30px', marginBottom: '45px' }}>
               <h2 style={{ fontSize: '1.35rem', color: '#0f172a', marginBottom: '14px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <Target size={22} color="#1a5c2e" /> Why SAT Grammar is the Fastest Route to 750+
+                <Target size={22} color="#1a5c2e" /> Why SAT grammar practice matters
               </h2>
               <p>
                 Unlike reading comprehension questions—which require interpreting nuanced historical passages or subtle scientific arguments—<strong>Standard English Conventions questions test fixed, mathematical rules</strong>. A comma splice is always incorrect. A singular subject always takes a singular verb. A colon always demands an independent clause.
@@ -298,10 +315,10 @@ const SatGrammarRulesGuide = () => {
             {/* ADMISSIONS CONTACT FOOTER CARD */}
             <div className="article-contact-footer" style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '30px', textAlign: 'center', marginTop: '40px' }}>
               <h3 style={{ fontSize: '1.3rem', color: '#0f172a', marginBottom: '8px' }}>
-                Need 1-on-1 Help to Reach 750+ on SAT Reading &amp; Writing?
+                Need help with SAT Reading &amp; Writing?
               </h3>
               <p style={{ color: '#64748b', maxWidth: '600px', margin: '0 auto 20px', fontSize: '0.95rem' }}>
-                Our experienced SAT verbal trainers at Nitaq Academy in Al Majaz 3, Sharjah help students master timing, eliminate careless errors, and score in the 99th percentile.
+                Nitaq Academy in Al Majaz 3, Sharjah offers SAT preparation support for students working on timing, grammar, reading comprehension and exam strategies.
               </p>
               <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', flexWrap: 'wrap' }}>
                 <a 
