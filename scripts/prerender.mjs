@@ -115,6 +115,7 @@ const ROUTES = [
   '/article/sat-grammar-rules-digital-reading-writing-guide',
   '/article/sat-math-formula-sheet-desmos-calculator-guide',
   '/article/sat-test-centers-uae-sharjah-dubai-guide',
+  '/article/march-sat-2027-study-plan-uae',
   '/article/sat-dates-uae-2026-2027-test-dates',
   '/article/bluebook-sat-guide-digital-exam-app',
   '/article/desmos-sat-guide-math-calculator-strategies',
