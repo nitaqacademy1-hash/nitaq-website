@@ -1,3 +1,5 @@
+import { languageCourses } from './data/languageCourseContent.js';
+
 export const seoRoutes = [
 {
   "path": "/article/march-sat-2027-study-plan-uae",
@@ -3994,4 +3996,13 @@ const arabicSeo = {
 for (const [path, ar] of Object.entries(arabicSeo)) {
   const route = seoRoutes.find(r => r.path === path);
   if (route) route.ar = ar;
+}
+
+// Reviewed bilingual language landing-page data supersedes legacy claims.
+for (const [key, course] of Object.entries(languageCourses)) {
+  const route = seoRoutes.find(r => r.path === '/' + key);
+  if (!route) continue;
+  const localeMeta = (value) => ({ title: value.metaTitle, description: value.description, ogTitle: value.metaTitle, ogDescription: value.description, ogImage: course.image, dateModified: '2026-12-30', faqSchema: value.faqs.map(([question, answer]) => ({question, answer})), courseSchema: {name: value.title, description: value.description} });
+  Object.assign(route, localeMeta(course.en));
+  route.ar = { ...route.ar, ...localeMeta(course.ar) };
 }

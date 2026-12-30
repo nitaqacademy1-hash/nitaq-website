@@ -694,7 +694,9 @@ const CourseLayout = ({
   heroImage, 
   badgeTitle, 
   badgeSubtitle, 
-  eyebrow, 
+  eyebrow,
+  localizedContent = false,
+  localizedHero,
   children 
 }) => {
   const { lang } = useLanguage();
@@ -711,15 +713,15 @@ const CourseLayout = ({
     }
   }
 
-  const effectiveTitle = (isAr && matchedLookup?.title) || title;
-  const effectiveSubtitle = (isAr && matchedLookup?.subtitle) || subtitle;
+  const effectiveTitle = localizedHero?.title || (isAr && matchedLookup?.title) || title;
+  const effectiveSubtitle = localizedHero?.subtitle || (isAr && matchedLookup?.subtitle) || subtitle;
   const courseSlug = title ? title.split(' - ')[0].toLowerCase().replace(/[^a-z0-9]+/g, '_') : 'course';
   const visuals = getCourseVisuals(title, heroImage, badgeTitle, badgeSubtitle, eyebrow);
   const curr = getArabicCurriculum(title);
 
-  const effectiveEyebrow = (isAr && matchedLookup?.eyebrow) || visuals.eyebrow;
-  const effectiveBadgeTitle = (isAr && matchedLookup?.badgeTitle) || visuals.badgeTitle;
-  const effectiveBadgeSubtitle = (isAr && matchedLookup?.badgeSubtitle) || visuals.badgeSubtitle;
+  const effectiveEyebrow = localizedHero?.eyebrow || (isAr && matchedLookup?.eyebrow) || visuals.eyebrow;
+  const effectiveBadgeTitle = localizedHero?.badgeTitle || (isAr && matchedLookup?.badgeTitle) || visuals.badgeTitle;
+  const effectiveBadgeSubtitle = localizedHero?.badgeSubtitle || (isAr && matchedLookup?.badgeSubtitle) || visuals.badgeSubtitle;
 
   // Normalize infoData into up to 4 items for the snapshot strip
   const snapshotEntries = infoData ? Object.entries(infoData).slice(0, 4) : [];
@@ -834,7 +836,7 @@ const CourseLayout = ({
       {/* ── 3. MAIN COURSE CONTENT (Preserving 100% of all existing content in English, authentic Arabic curriculum when in Arabic) ── */}
       <section className="course-body-section">
         <div className="sat-section-container">
-          {isAr ? (
+          {isAr && !localizedContent ? (
             <div className="arabic-course-content">
               {/* Program Overview Card */}
               <div className="content-card">
