@@ -89,7 +89,6 @@ const SEO = ({ title, description, faqSchema, ogTitle, ogDescription, ogImage, n
           closes: '20:00'
         }
       ],
-      priceRange: 'AED 1200 - AED 4800',
       knowsAbout: [
         'Digital SAT Preparation',
         'Desmos Graphing Calculator Speed Strategies',

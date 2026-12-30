@@ -1,4 +1,39 @@
 export const seoRoutes = [
+{
+  "path": "/article/march-sat-2027-study-plan-uae",
+  "title": "March 2027 SAT: 8-Week Study Plan for UAE Students | Nitaq Academy",
+  "description": "Preparing for the March 6, 2027 SAT in the UAE? Follow an eight-week study plan, practice with Bluebook, review Math and Reading & Writing, and plan registration.",
+  "canonical": "https://www.nitaqacademy.com/article/march-sat-2027-study-plan-uae",
+  "ogTitle": "March 2027 SAT: 8-Week Study Plan for UAE Students",
+  "ogDescription": "Preparing for the March 6, 2027 SAT in the UAE? Follow an eight-week study plan, practice with Bluebook, review Math and Reading & Writing, and plan registration.",
+  "ogImage": "/images/sat_v2.webp",
+  "twitterCard": "summary_large_image",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "keywords": "march sat 2027 study plan, march sat preparation uae, 8 week sat study plan, sat coaching sharjah",
+  "faqSchema": [
+    {
+      "question": "When should I start preparing for the March 2027 SAT?",
+      "answer": "An eight-week plan can start on January 9, 2027, for the March 6 test. Start earlier if your baseline scores suggest substantial gaps, and adjust the plan around school commitments."
+    },
+    {
+      "question": "When is the registration deadline for the March 2027 SAT?",
+      "answer": "The regular deadline is February 19, 2027, and the late deadline is February 23, 2027. College Board deadlines are in US Eastern Time; check seat availability and registration directly with College Board."
+    },
+    {
+      "question": "How many hours should I study every week?",
+      "answer": "Begin with a sustainable schedule of four to six focused hours per week, split across Math, Reading and Writing, and error review. Adjust based on your diagnostic results, school workload and target score."
+    },
+    {
+      "question": "Can I prepare for the SAT with free resources?",
+      "answer": "Yes. College Board Bluebook practice tests and official SAT practice on Khan Academy are free resources. Structured coaching may be useful if you need help identifying mistakes or staying on schedule."
+    },
+    {
+      "question": "Where can I get SAT preparation support in Sharjah?",
+      "answer": "Nitaq Academy offers SAT preparation in Al Majaz 3, Sharjah. Contact admissions for available batches, training options and fees."
+    }
+  ]
+},
   {
     path: "/article/how-to-prepare-for-november-sat-score-calculator",
     title: "How to Prepare for the November SAT (& December SAT): Study Plan, Practice Tests & Score Calculator | Nitaq Academy",
