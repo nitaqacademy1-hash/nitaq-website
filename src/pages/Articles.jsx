@@ -5,6 +5,17 @@ import SEO from '../components/SEO';
 import { Calendar, User, ArrowRight, ExternalLink, Filter, Search } from 'lucide-react';
 
 const articles = [
+{
+    "id": 47,
+    "title": "March 2027 SAT: 8-Week Study Plan for UAE Students",
+    "excerpt": "Preparing for the March 6, 2027 SAT in the UAE? Follow an eight-week study plan, practice with Bluebook, review Math and Reading & Writing, and plan registration.",
+    "category": "SAT Preparation",
+    "path": "/article/march-sat-2027-study-plan-uae",
+    "coursePath": "/sat-preparation-sharjah",
+    "courseLabel": "SAT Course",
+    "date": "December 30, 2026",
+    "image": "/images/sat_v2.webp"
+},
     {
         id: 46,
         title: "How to Prepare for the November SAT (& December SAT): Study Plan, Practice Tests & Score Calculator",
