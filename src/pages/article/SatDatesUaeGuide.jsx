@@ -11,78 +11,82 @@ const SatDatesUaeGuide = () => {
   const toggleFaq = (index) => setOpenFaq(openFaq === index ? null : index);
 
   const testDates = [
-    {
-      season: 'Autumn 2026',
-      testDate: 'Saturday, October 3, 2026',
-      regDeadline: 'September 18, 2026',
-      lateDeadline: 'September 22, 2026',
-      status: 'Concluded',
-      badgeClass: 'sat-badge-past',
-      badgeText: 'Past Sitting',
-      notes: 'First major sitting for Grade 12 early university applications.'
-    },
-    {
-      season: 'Autumn 2026',
-      testDate: 'Saturday, November 7, 2026',
-      regDeadline: 'October 23, 2026',
-      lateDeadline: 'October 27, 2026',
-      status: 'High Demand',
-      badgeClass: 'sat-badge-hot',
-      badgeText: 'High Demand — Book Early',
-      notes: 'Peak test date in UAE. Sharjah & Dubai centers typically fill 3 weeks prior.'
-    },
-    {
-      season: 'Winter 2026',
-      testDate: 'Saturday, December 5, 2026',
-      regDeadline: 'November 20, 2026',
-      lateDeadline: 'November 24, 2026',
-      status: 'Registration Open',
-      badgeClass: 'sat-badge-open',
-      badgeText: 'Registration Open',
-      notes: 'Final chance for January 2027 university regular decision cutoffs.'
-    },
-    {
-      season: 'Spring 2027',
-      testDate: 'Saturday, March 13, 2027',
-      regDeadline: 'February 26, 2027',
-      lateDeadline: 'March 2, 2027',
-      status: 'Early Booking',
-      badgeClass: 'sat-badge-future',
-      badgeText: 'Registration Opening Soon',
-      notes: 'Ideal baseline testing sitting for Grade 11 high school students.'
-    },
-    {
-      season: 'Spring 2027',
-      testDate: 'Saturday, May 8, 2027',
-      regDeadline: 'April 23, 2027',
-      lateDeadline: 'April 27, 2027',
-      status: 'Scheduled',
-      badgeClass: 'sat-badge-future',
-      badgeText: '2027 Cycle',
-      notes: 'Spring testing sitting before school final board examinations.'
-    },
-    {
-      season: 'Summer 2027',
-      testDate: 'Saturday, June 5, 2027',
-      regDeadline: 'May 21, 2027',
-      lateDeadline: 'May 25, 2027',
-      status: 'Scheduled',
-      badgeClass: 'sat-badge-future',
-      badgeText: '2027 Cycle',
-      notes: 'Final sitting of the academic year before summer university preparation.'
-    }
-  ];
-
+  {
+    "testDate": "Saturday, March 6, 2027",
+    "regDeadline": "February 19, 2027",
+    "lateDeadline": "February 23, 2027",
+    "status": "Check availability",
+    "badgeClass": "sat-badge-open",
+    "badgeText": "Check seats",
+    "notes": "Scheduled score release: March 19, 2027"
+  },
+  {
+    "testDate": "Saturday, May 1, 2027",
+    "regDeadline": "April 16, 2027",
+    "lateDeadline": "April 20, 2027",
+    "status": "Check availability",
+    "badgeClass": "sat-badge-open",
+    "badgeText": "Check seats",
+    "notes": "Scheduled score release: May 14, 2027"
+  },
+  {
+    "testDate": "Saturday, June 5, 2027",
+    "regDeadline": "May 21, 2027",
+    "lateDeadline": "May 25, 2027",
+    "status": "Check availability",
+    "badgeClass": "sat-badge-open",
+    "badgeText": "Check seats",
+    "notes": "Scheduled score release: June 21, 2027"
+  }
+];
   const feeTable = [
-    { item: 'Digital SAT International Registration', costAed: '~AED 405 (USD 111)', details: 'Includes base test fee USD 68 + International Regional Fee USD 43.' },
-    { item: 'Late Registration Fee', costAed: '~AED 125 (USD 34)', details: 'Applied when registering after the regular deadline up to the late deadline.' },
-    { item: 'Test Center Change Fee', costAed: '~AED 92 (USD 25)', details: 'Switching test centers within Sharjah or Dubai subject to seat availability.' },
-    { item: 'Date Cancellation & Refund', costAed: 'Partial Refund (USD 25 retained)', details: 'Cancellations must be done at least 5 days prior via your College Board account.' }
-  ];
+  {
+    "item": "Standard international registration",
+    "costAed": "~AED 408 (USD 111)",
+    "details": "USD 68 base fee plus USD 43 international fee. Selected locations may charge USD 24 extra."
+  },
+  {
+    "item": "Late registration",
+    "costAed": "~AED 140 (USD 38)",
+    "details": "Additional fee for registering during the late registration window."
+  },
+  {
+    "item": "Test center change",
+    "costAed": "~AED 125 (USD 34)",
+    "details": "Subject to availability and the change deadline."
+  },
+  {
+    "item": "Cancellation",
+    "costAed": "USD 34 or USD 44",
+    "details": "USD 34 by the change deadline; USD 44 for late cancellation before the applicable cutoff."
+  }
+];
+  const faqs = [
+  {
+    "q": "When are the next SAT exam dates in the UAE in 2027?",
+    "a": "The next scheduled international SAT dates are March 6, May 1 and June 5, 2027. Registration is subject to available seats."
+  },
+  {
+    "q": "How much does the SAT cost in the UAE?",
+    "a": "Through June 2027, the standard international fee is USD 111 (approximately AED 408), including the regional fee. Late registration costs an additional USD 38; selected locations may charge another USD 24."
+  },
+  {
+    "q": "What if my preferred Sharjah or Dubai test center is full?",
+    "a": "Check other dates or available centers through your College Board account. Availability varies by date and location."
+  },
+  {
+    "q": "When will SAT scores be released in 2027?",
+    "a": "Spring score release dates are March 19, May 14 and June 21, 2027, respectively. Check the College Board score release schedule for updates."
+  },
+  {
+    "q": "Can I change my SAT test date after booking?",
+    "a": "To change your test date, cancel your existing registration and register again. Cancellation fees apply; changing the test center alone costs USD 34."
+  }
+];
 
   return (
     <main className="article-details-page sat-guide-page">
-      <SEO />
+      <SEO title="SAT Dates UAE 2027: Exam Dates, Deadlines & Fees | Nitaq Academy" description="Find the March, May and June 2027 SAT dates in the UAE, registration deadlines, fees in AED and score release dates. Plan your SAT preparation in Sharjah." faqSchema={faqs.map(({q, a}) => ({question: q, answer: a}))} />
 
       {/* Breadcrumb Navigation */}
       <div className="breadcrumb-wrapper">
@@ -92,7 +96,7 @@ const SatDatesUaeGuide = () => {
             <ChevronRight size={14} />
             <Link to="/articles">Articles</Link>
             <ChevronRight size={14} />
-            <span>SAT Dates UAE 2026–2027</span>
+            <span>SAT Dates UAE 2027</span>
           </nav>
         </div>
       </div>
@@ -101,13 +105,13 @@ const SatDatesUaeGuide = () => {
         {/* Header */}
         <div className="article-header" style={{ maxWidth: '900px', margin: '40px auto 32px' }}>
           <span className="article-category" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-            <Calendar size={14} /> Official SAT Schedule UAE (2026–2027)
+            <Calendar size={14} /> SAT Schedule UAE (2027)
           </span>
           <h1 style={{ fontSize: 'clamp(2rem, 4vw, 2.85rem)', lineHeight: 1.25, marginTop: '12px', marginBottom: '16px' }}>
-            SAT Dates UAE 2026–2027: Test Dates, Registration Deadlines & Centers
+            SAT Dates UAE 2027: Exam Dates, Registration Deadlines & Fees
           </h1>
           <p className="lead-text" style={{ fontSize: '1.15rem', color: '#475569', lineHeight: 1.7, marginBottom: '24px' }}>
-            Complete schedule of upcoming Digital SAT exam dates in the UAE, registration deadlines, Sharjah and Dubai center availability, registration fees in AED, and late registration rules.
+            The next scheduled Digital SAT exams in the UAE are March 6, May 1 and June 5, 2027. Compare registration deadlines, fees in AED, score release dates and how to check available test centers.
           </p>
 
           <div className="article-meta" style={{ display: 'flex', flexWrap: 'wrap', gap: '18px', marginTop: '20px', alignItems: 'center' }}>
@@ -122,8 +126,8 @@ const SatDatesUaeGuide = () => {
             <div className="meta-item">
               <Calendar size={18} className="meta-icon" />
               <div className="meta-text">
-                <span className="meta-label">Published</span>
-                <span className="meta-value">October 2026 Edition</span>
+                <span className="meta-label">Updated</span>
+                <span className="meta-value">30 December 2026</span>
               </div>
             </div>
             <div className="meta-divider"></div>
@@ -139,7 +143,7 @@ const SatDatesUaeGuide = () => {
               <ShieldCheck size={18} className="meta-icon" />
               <div className="meta-text">
                 <span className="meta-label">Verified</span>
-                <span className="meta-value">College Board Official</span>
+                <span className="meta-value">College Board sources</span>
               </div>
             </div>
           </div>
@@ -158,9 +162,9 @@ const SatDatesUaeGuide = () => {
           <div className="sat-alert-box">
             <AlertCircle size={24} color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
             <div>
-              <h3 className="sat-alert-title">November & December UAE Test Seats Fill Fast</h3>
+              <h3 className="sat-alert-title">Check March, May and June test center availability</h3>
               <p className="sat-alert-desc">
-                High-demand test centers in Sharjah (Wesgreen, ASCS) and Dubai (Dubai College, ASD, GEMS) frequently reach full capacity 3 to 4 weeks before registration closes. We advise booking your seat immediately upon opening to avoid distant commuting across emirates.
+                Choose United Arab Emirates when registering through College Board and check available seats for your preferred date. Register early, as availability can change. Nitaq Academy is a preparation provider, not the exam registration authority.
               </p>
             </div>
           </div>
@@ -171,7 +175,7 @@ const SatDatesUaeGuide = () => {
             Official Digital SAT Dates Schedule for UAE Students
           </h2>
           <p>
-            All Digital SAT sessions are administered on Saturday mornings in authorized testing schools across the UAE. Make sure to download and test the College Board Bluebook testing application on your laptop or tablet at least 5 days prior to your test date.
+            Source: <a href="https://satsuite.collegeboard.org/sat/dates-deadlines" target="_blank" rel="noopener noreferrer">College Board SAT dates and deadlines</a>. Deadlines are at 11:59 p.m. US Eastern Time. Students requesting a loan device should register and request it at least 30 days before the test. Check <a href="https://satsuite.collegeboard.org/scores/score-release-dates" target="_blank" rel="noopener noreferrer">score release dates</a> and <a href="https://bluebook.collegeboard.org/" target="_blank" rel="noopener noreferrer">Bluebook</a> requirements.
           </p>
 
           <div className="sat-table-wrap">
@@ -181,7 +185,7 @@ const SatDatesUaeGuide = () => {
                   <th>Test Date</th>
                   <th>Registration Deadline</th>
                   <th>Late Registration</th>
-                  <th>Status & Trend</th>
+                  <th>Availability</th>
                 </tr>
               </thead>
               <tbody>
@@ -210,7 +214,7 @@ const SatDatesUaeGuide = () => {
             Digital SAT Registration Fees in UAE (AED & USD)
           </h2>
           <p>
-            The College Board charges international students a base registration fee plus an international regional delivery fee. Below is the official fee breakdown converted to UAE Dirhams:
+            These <a href="https://satsuite.collegeboard.org/sat/registration/international-testing/fees" target="_blank" rel="noopener noreferrer">College Board international fees</a> apply through June 2027. AED conversions are approximate; confirm your actual charge at checkout.
           </p>
 
           <div className="sat-cards-grid">
@@ -234,7 +238,7 @@ const SatDatesUaeGuide = () => {
             <div>
               <h3 className="sat-step-title">Grade 11 (Junior Year) Students: The 2-Test Strategy</h3>
               <p className="sat-step-desc">
-                Take your first official SAT in <strong>March or May 2027</strong> after completing a diagnostic assessment in Autumn 2026. This allows you to evaluate your true score under timed exam conditions and gives you the summer to target weak areas before an elite second sitting in Autumn 2027.
+                Consider your first SAT in <strong>March or May 2027</strong> if your practice scores and school schedule support it. Allow time for targeted preparation and a possible retake before university applications.
               </p>
             </div>
           </div>
@@ -244,7 +248,7 @@ const SatDatesUaeGuide = () => {
             <div>
               <h3 className="sat-step-title">Grade 12 (Senior Year) Students: University Deadlines</h3>
               <p className="sat-step-desc">
-                For UAE university admissions (such as the American University of Sharjah, Khalifa University) and global universities in the US/UK, <strong>November 7 or December 5, 2026</strong> is your critical deadline. Digital SAT scores are released in just 13 to 14 days, arriving well before January university application cutoffs.
+                Check each university’s application and score submission deadlines before booking a test. Use the expected score release dates above and allow time to send your scores. A spring test may be too late for some admission deadlines.
               </p>
             </div>
           </div>
@@ -272,28 +276,7 @@ const SatDatesUaeGuide = () => {
           </h2>
 
           <div className="sat-faq-wrap">
-            {[
-              {
-                q: 'When is the November SAT in the UAE for 2026?',
-                a: 'The November Digital SAT takes place on Saturday, November 7, 2026. The regular registration deadline is October 23, 2026, and the late registration deadline is October 27, 2026.'
-              },
-              {
-                q: 'What is the exact registration deadline for the December SAT in UAE?',
-                a: 'For the December 5, 2026 test sitting, regular registration closes on November 20, 2026. Because December is the final testing date for regular decision university deadlines, centers fill very quickly.'
-              },
-              {
-                q: 'What happens if all Sharjah or Dubai SAT centers are fully booked?',
-                a: 'If your preferred school in Sharjah (e.g., Wesgreen or ASCS) or Dubai is full, check neighboring centers in Ajman or Dubai schools with larger testing halls (such as Dubai College or GEMS). You can also sign up for the College Board waitlist if opened by the center.'
-              },
-              {
-                q: 'How many days after the test are Digital SAT scores released in UAE?',
-                a: 'Digital SAT scores are released online 13 to 14 days after exam day. For a Saturday sitting, scores are typically published on the second following Friday afternoon UAE time.'
-              },
-              {
-                q: 'Can I change my SAT test date after booking?',
-                a: 'Yes. You can change your test date through your College Board student portal, subject to a USD 25 (~AED 92) test change fee and seat availability at an authorized UAE center.'
-              }
-            ].map((faq, idx) => (
+            {faqs.map((faq, idx) => (
               <div key={idx} className="sat-faq-item">
                 <button
                   type="button"

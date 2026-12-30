@@ -696,12 +696,21 @@ const SATCourse = () => {
               <Link to="/article/sat-dates-uae-2026-2027-test-dates" className="sat-guide-card">
                 <div>
                   <div className="sat-guide-tag">{isAr ? 'مواعيد الاختبار' : 'TEST DATES'}</div>
-                  <h3 className="sat-guide-title">{isAr ? 'مواعيد اختبار SAT في الإمارات 2026–2027' : 'SAT Dates UAE 2026–2027 Schedule'}</h3>
+                  <h3 className="sat-guide-title">{isAr ? 'مواعيد اختبار SAT في الإمارات 2027' : 'SAT Dates UAE 2027 Schedule'}</h3>
                   <p className="sat-guide-desc">
                     {isAr ? 'جدول المواعيد ومواعيد التسجيل النهائي والرسوم بالدرهم الإماراتي ومراكز الاختبار.' : 'Upcoming registration deadlines, late registration rules, exam dates, and AED fee breakdown.'}
                   </p>
                 </div>
                 <span className="sat-guide-link-text">{isAr ? 'عرض المواعيد ←' : 'View Test Dates →'}</span>
+              </Link>
+
+              <Link to="/article/how-to-register-for-sat-exam-uae-guide" className="sat-guide-card">
+                <div>
+                  <div className="sat-guide-tag">{isAr ? 'التسجيل' : 'REGISTRATION'}</div>
+                  <h3 className="sat-guide-title">{isAr ? 'كيفية التسجيل لاختبار SAT في الإمارات' : 'How to Register for SAT in UAE'}</h3>
+                  <p className="sat-guide-desc">{isAr ? 'خطوات التسجيل والرسوم والمواعيد ومتطلبات الاختبار.' : 'Step-by-step registration, fees, deadlines and test-day requirements for 2027.'}</p>
+                </div>
+                <span className="sat-guide-link-text">{isAr ? 'اقرأ الدليل ←' : 'Read Registration Guide →'}</span>
               </Link>
 
               <Link to="/article/desmos-sat-guide-math-calculator-strategies" className="sat-guide-card">

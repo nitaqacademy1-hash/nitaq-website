@@ -40,11 +40,11 @@ const HowToRegisterForSatGuide = () => {
     },
     {
       question: "How much does the SAT exam cost in the UAE?",
-      answer: "The official College Board SAT registration fee for international students in the UAE is $68 (standard registration) plus a $43 international region fee, totaling $111 USD (approximately AED 408 to AED 410). If you register during the late registration window, an additional late fee of $34 applies."
+      answer: "The official College Board SAT registration fee for international students in the UAE is $68 (standard registration) plus a $43 international region fee, totaling $111 USD (approximately AED 408 to AED 410). Through June 2027, late registration adds $38 and selected test locations may charge another $24."
     },
     {
       question: "What identification (ID) is required for SAT test day in UAE?",
-      answer: "Students testing in the UAE must present a valid, government-issued photo ID. An original valid Passport or an original UAE Federal Emirates ID card is mandatory. The first and last names on your ID must exactly match the name on your official SAT Admission Ticket."
+      answer: "Students testing in the UAE need an acceptable original photo ID, such as a valid passport or national ID. Your name must match your admission ticket. Students traveling from another country may need a passport; confirm the official College Board ID rules."
     },
     {
       question: "Can I take the Digital SAT on my own laptop or tablet?",
@@ -52,15 +52,15 @@ const HowToRegisterForSatGuide = () => {
     },
     {
       question: "When should UAE high school students register for the SAT?",
-      answer: "We strongly recommend registering at least 5 to 8 weeks before your desired test date. Test centers in Sharjah (Al Majaz, Muwaileh) and Dubai fill up quickly for high-demand sessions like October, November, and March. Booking early ensures you secure your closest neighborhood test center."
+      answer: "Register early to improve your choice of date and location. Seat availability depends on the test date and center. If you need to borrow a device from College Board, register and request it at least 30 days before test day."
     },
     {
       question: "What is the difference between registration deadlines and late registration?",
-      answer: "The regular registration deadline is typically 3 to 4 weeks prior to the test date. Late registration remains open for another 10 to 14 days, but incurs an extra $34 fee. After the late registration deadline passes, no further registrations or waitlists are permitted."
+      answer: "For March 6, May 1 and June 5, 2027, the regular deadlines are February 19, April 16 and May 21 respectively. Late deadlines are February 23, April 20 and May 25; the additional fee is $38. Deadlines are 11:59 p.m. US Eastern Time."
     },
     {
       question: "How can I change my SAT test center or test date after registering?",
-      answer: "You can change your test center or reschedule your test date by logging into your College Board account and selecting 'Change Registration'. Note that College Board charges a $29 change fee, and seat availability at your new chosen center is not guaranteed."
+      answer: "Changing the test center costs $34 and depends on seat availability. To change the test date, cancel your existing registration and register again; cancellation fees apply."
     },
     {
       question: "What should I do immediately after completing SAT registration?",
@@ -72,13 +72,13 @@ const HowToRegisterForSatGuide = () => {
     },
     {
       question: "How long are SAT scores valid for university admissions in the UAE?",
-      answer: "Official SAT scores are valid for 5 years. UAE universities such as American University of Sharjah (AUS), Khalifa University, University of Sharjah, and NYU Abu Dhabi accept scores from tests taken within their respective admission guidelines."
+      answer: "Score acceptance and recency requirements vary by university and program. Confirm the policy directly with your intended university."
     }
   ];
 
   return (
     <main className="article-details-page">
-      <SEO />
+      <SEO title="SAT Registration UAE 2027: Steps, Dates & Fees | Nitaq Academy" description="Learn how to register for the Digital SAT in the UAE in 2027, check exam dates and fees, choose a test center and prepare your ID and Bluebook device." faqSchema={faqs} />
 
       {/* Breadcrumb Navigation */}
       <div className="breadcrumb-wrapper">
@@ -99,10 +99,10 @@ const HowToRegisterForSatGuide = () => {
           {/* Article Header */}
           <div className="article-header" style={{ maxWidth: '900px', margin: '0 auto 40px' }}>
             <span className="article-category" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-              <Sparkles size={14} /> Official UAE Admissions &amp; Registration Guide
+              <Sparkles size={14} /> UAE SAT Registration Guide
             </span>
             <h1 style={{ fontSize: 'clamp(2rem, 4vw, 2.85rem)', lineHeight: 1.25, marginTop: '12px', marginBottom: '16px' }}>
-              How to Register for the Digital SAT in UAE: Official Step-by-Step Guide (2026–2027)
+              How to Register for the Digital SAT in UAE: 2027 Step-by-Step Guide
             </h1>
             <p className="lead-text" style={{ fontSize: '1.15rem', color: '#475569', lineHeight: 1.7 }}>
               Everything UAE students and parents need to know about registering for the Digital SAT: creating your College Board account, choosing test centers in Sharjah and Dubai, Bluebook requirements, registration fees, and avoiding common test-day pitfalls.
@@ -120,8 +120,8 @@ const HowToRegisterForSatGuide = () => {
               <div className="meta-item">
                 <Calendar size={18} className="meta-icon" />
                 <div className="meta-text">
-                  <span className="meta-label">Published</span>
-                  <span className="meta-value">October 2026 Edition</span>
+                  <span className="meta-label">Updated</span>
+                  <span className="meta-value">30 December 2026</span>
                 </div>
               </div>
               <div className="meta-divider"></div>
@@ -227,13 +227,13 @@ const HowToRegisterForSatGuide = () => {
                   <h3 style={{ fontSize: '1.3rem', color: '#0f172a', margin: 0 }}>Select Your Test Date and Preferred UAE Test Center</h3>
                 </div>
                 <p>
-                  Select the SAT administration date you are targeting (e.g., October, November, December, March, May, or June).
+                  Select your preferred available test date, such as March 6, May 1 or June 5, 2027.
                 </p>
                 <p>
                   Next, select <strong>"United Arab Emirates"</strong> in the country dropdown. The portal will show all available test centers with open seats across <strong>Sharjah</strong>, <strong>Dubai</strong>, <strong>Abu Dhabi</strong>, and <strong>Ajman</strong>.
                 </p>
                 <div style={{ background: '#f0fdf4', borderLeft: '4px solid #16a34a', padding: '14px 18px', borderRadius: '8px', marginTop: '12px' }}>
-                  <strong style={{ color: '#15803d' }}>PRO TIP:</strong> Test centers in popular school hubs such as <em>Muwaileh &amp; Al Majaz (Sharjah)</em> or <em>Al Barsha &amp; Academic City (Dubai)</em> reach full capacity 4 to 6 weeks before registration deadlines. Always register as soon as test dates open to avoid having to travel to another emirate.
+                  <strong style={{ color: '#15803d' }}>PRO TIP:</strong> Register early to improve your choice of available test centers. Available seats are not guaranteed and may change.
                 </div>
               </div>
 
@@ -248,8 +248,8 @@ const HowToRegisterForSatGuide = () => {
                 </p>
                 <ul style={{ paddingLeft: '20px', marginTop: '10px' }}>
                   <li><strong>Head and shoulders only:</strong> Facing directly towards the camera.</li>
-                  <li><strong>Lighting &amp; Background:</strong> Neutral, plain white or light off-white background with no dark shadows.</li>
-                  <li><strong>Appearance:</strong> No sunglasses, hats, or digital photo filters. Religious headwear is permitted provided your full face is visible from forehead to chin.</li>
+                  <li><strong>Lighting &amp; Background:</strong> Even lighting, with your face and eyes clearly visible and no dark shadows.</li>
+                  <li><strong>Appearance:</strong> Use an unaltered photo with your full face visible. Review the official photo requirements before uploading.</li>
                 </ul>
               </div>
 
@@ -260,7 +260,7 @@ const HowToRegisterForSatGuide = () => {
                   <h3 style={{ fontSize: '1.3rem', color: '#0f172a', margin: 0 }}>Review Testing Device Requirements (Bluebook App)</h3>
                 </div>
                 <p>
-                  Because the SAT is now 100% digital, you must bring an approved testing device to your examination center:
+                  Bring an approved testing device or request to borrow one from College Board at least 30 days in advance. Review Bluebook device requirements:
                 </p>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '12px', margin: '14px 0' }}>
                   <div style={{ padding: '12px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -321,10 +321,10 @@ const HowToRegisterForSatGuide = () => {
             {/* UPCOMING TEST DATES TABLE */}
             <section id="sat-dates-schedule" style={{ marginBottom: '50px' }}>
               <h2 style={{ fontSize: '1.8rem', color: '#0f172a', marginBottom: '20px' }}>
-                Upcoming Digital SAT Test Dates in the UAE (2026–2027)
+                Upcoming Digital SAT Test Dates in the UAE (2027)
               </h2>
               <p>
-                Plan your preparation timeline according to the official College Board international testing schedule. We recommend registering at least 6 weeks in advance:
+                Plan with the <a href="https://satsuite.collegeboard.org/sat/dates-deadlines" target="_blank" rel="noopener noreferrer">official College Board schedule</a>. All deadlines are 11:59 p.m. US Eastern Time. See our <Link to="/article/sat-dates-uae-2026-2027-test-dates">SAT dates and fee guide</Link> for score release dates.
               </p>
               <div style={{ overflowX: 'auto', borderRadius: '12px', border: '1px solid #e2e8f0', marginTop: '16px' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', minWidth: '600px' }}>
@@ -337,26 +337,16 @@ const HowToRegisterForSatGuide = () => {
                   </thead>
                   <tbody>
                     <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                      <td style={{ padding: '14px 18px', fontWeight: 600 }}>November 7, 2026</td>
-                      <td style={{ padding: '14px 18px' }}>October 23, 2026</td>
-                      <td style={{ padding: '14px 18px', color: '#b45309' }}>October 27, 2026</td>
+                      <td style={{ padding: '14px 18px', fontWeight: 600 }}>March 6, 2027</td>
+                      <td style={{ padding: '14px 18px' }}>February 19, 2027</td>
+                      <td style={{ padding: '14px 18px', color: '#b45309' }}>February 23, 2027</td>
                     </tr>
                     <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                      <td style={{ padding: '14px 18px', fontWeight: 600 }}>December 5, 2026</td>
-                      <td style={{ padding: '14px 18px' }}>November 20, 2026</td>
-                      <td style={{ padding: '14px 18px', color: '#b45309' }}>November 24, 2026</td>
+                      <td style={{ padding: '14px 18px', fontWeight: 600 }}>May 1, 2027</td>
+                      <td style={{ padding: '14px 18px' }}>April 16, 2027</td>
+                      <td style={{ padding: '14px 18px', color: '#b45309' }}>April 20, 2027</td>
                     </tr>
                     <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                      <td style={{ padding: '14px 18px', fontWeight: 600 }}>March 13, 2027</td>
-                      <td style={{ padding: '14px 18px' }}>February 26, 2027</td>
-                      <td style={{ padding: '14px 18px', color: '#b45309' }}>March 2, 2027</td>
-                    </tr>
-                    <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                      <td style={{ padding: '14px 18px', fontWeight: 600 }}>May 8, 2027</td>
-                      <td style={{ padding: '14px 18px' }}>April 23, 2027</td>
-                      <td style={{ padding: '14px 18px', color: '#b45309' }}>April 27, 2027</td>
-                    </tr>
-                    <tr>
                       <td style={{ padding: '14px 18px', fontWeight: 600 }}>June 5, 2027</td>
                       <td style={{ padding: '14px 18px' }}>May 21, 2027</td>
                       <td style={{ padding: '14px 18px', color: '#b45309' }}>May 25, 2027</td>
@@ -384,9 +374,9 @@ const HowToRegisterForSatGuide = () => {
                 {[
                   { key: 'collegeBoardAccount', text: 'Created official student account at collegeboard.org' },
                   { key: 'passportMatch', text: 'Verified legal First & Last name exactly matches original Passport / Emirates ID' },
-                  { key: 'photoReady', text: 'Prepared passport-style digital photo with plain light background' },
-                  { key: 'testCenterChosen', text: 'Selected closest test center in Sharjah (Al Majaz / Muwaileh) or Dubai' },
-                  { key: 'feePaymentReady', text: 'Paid official $111 USD registration fee and downloaded receipt' },
+                  { key: 'photoReady', text: 'Prepared a photo meeting College Board requirements' },
+                  { key: 'testCenterChosen', text: 'Selected an available UAE test center' },
+                  { key: 'feePaymentReady', text: 'Confirmed registration fee and saved receipt' },
                   { key: 'bluebookDownloaded', text: 'Installed Bluebook app on testing laptop/iPad and completed device check' },
                   { key: 'diagnosticTaken', text: 'Taken a baseline diagnostic assessment to identify math & verbal weaknesses' }
                 ].map(({ key, text }) => (
@@ -436,43 +426,12 @@ const HowToRegisterForSatGuide = () => {
               </div>
             </section>
 
-            {/* POPULAR TEST CENTERS IN SHARJAH & DUBAI */}
+            {/* CHECK TEST CENTER AVAILABILITY */}
             <section style={{ marginBottom: '50px' }}>
-              <h2 style={{ fontSize: '1.8rem', color: '#0f172a', marginBottom: '20px' }}>
-                Popular SAT Test Centers in Sharjah &amp; Dubai
-              </h2>
-              <p>
-                When registering on College Board, you will see a list of accredited private international schools authorized to host the Digital SAT in the UAE. Common centers include:
-              </p>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px', marginTop: '20px' }}>
-                <div style={{ background: '#f8fafc', padding: '24px', borderRadius: '14px', border: '1px solid #e2e8f0' }}>
-                  <h3 style={{ fontSize: '1.2rem', color: '#1a5c2e', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <MapPin size={18} /> Sharjah Test Centers
-                  </h3>
-                  <ul style={{ paddingLeft: '20px', color: '#475569', fontSize: '0.95rem' }}>
-                    <li>American School of Creative Science (Maliha Road)</li>
-                    <li>International School of Choueifat (Sharjah)</li>
-                    <li>Wesgreen International School (Muwaileh)</li>
-                    <li>GEMS Millennium School (Sharjah)</li>
-                    <li>Sharjah American International School</li>
-                  </ul>
-                </div>
-                <div style={{ background: '#f8fafc', padding: '24px', borderRadius: '14px', border: '1px solid #e2e8f0' }}>
-                  <h3 style={{ fontSize: '1.2rem', color: '#1a5c2e', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <MapPin size={18} /> Dubai Test Centers
-                  </h3>
-                  <ul style={{ paddingLeft: '20px', color: '#475569', fontSize: '0.95rem' }}>
-                    <li>Dubai American Academy (Al Barsha)</li>
-                    <li>American School of Dubai (Al Barsha)</li>
-                    <li>GEMS Dubai American Academy</li>
-                    <li>Universal American School (Al Badia)</li>
-                    <li>Collegiate International School (Umm Suqeim)</li>
-                  </ul>
-                </div>
-              </div>
-              <p style={{ marginTop: '16px', fontSize: '0.95rem', color: '#64748b', fontStyle: 'italic' }}>
-                *Note: Center availability varies by testing date. If all Sharjah test centers are booked, check Dubai or Ajman centers which are easily reachable within a 20 to 30-minute commute.
-              </p>
+              <h2 style={{ fontSize: '1.8rem', color: '#0f172a', marginBottom: '20px' }}>How to find SAT test centers in Sharjah and Dubai</h2>
+              <p>Use the <a href="https://satsuite.collegeboard.org/sat/registration" target="_blank" rel="noopener noreferrer">College Board registration portal</a> to select the UAE and your desired test date. Check available seats in Sharjah, Dubai and other emirates before booking. Nitaq Academy provides preparation, not official exam registration.</p>
+              <h3>Official requirements and fees</h3>
+              <ul><li><a href="https://satsuite.collegeboard.org/sat/registration/international-testing/fees">International SAT fees and cancellation charges</a></li><li><a href="https://satsuite.collegeboard.org/sat/what-to-bring-do/id-requirements">Test-day identification rules</a></li><li><a href="https://satsuite.collegeboard.org/sat/registration/online-registration/photo-requirements">Registration photo requirements</a></li><li><a href="https://bluebook.collegeboard.org/">Bluebook device and setup requirements</a></li></ul>
             </section>
 
             {/* PREPARATION HUB BACKLINK CLUSTER */}
@@ -540,7 +499,7 @@ const HowToRegisterForSatGuide = () => {
                 Need Help with SAT Registration or Score Improvement?
               </h3>
               <p style={{ color: '#64748b', maxWidth: '600px', margin: '0 auto 20px', fontSize: '0.95rem' }}>
-                Our academic advisors in Sharjah assist students with test registration, official diagnostic baseline scoring, and personalized score boosting programs.
+                Our academic advisors in Sharjah assist students with test registration, diagnostic baseline scoring, and personalized score boosting programs.
               </p>
               <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', flexWrap: 'wrap' }}>
                 <a 
