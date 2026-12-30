@@ -55,28 +55,36 @@ export const seoRoutes = [
   },
   {
     path: "/article/sat-dates-uae-2026-2027-test-dates",
-    title: "SAT Dates UAE 2026–2027: October, November & December Test Dates | Nitaq Academy",
-    description: "Complete schedule of upcoming Digital SAT exam dates in UAE: registration deadlines, Sharjah & Dubai test center booking, AED fees, and late registration rules.",
+    title: "SAT Dates UAE 2027: Exam Dates, Deadlines & Fees | Nitaq Academy",
+    description: "Find the March, May and June 2027 SAT dates in the UAE, registration deadlines, fees in AED and score release dates. Plan your SAT preparation in Sharjah.",
     canonical: "https://www.nitaqacademy.com/article/sat-dates-uae-2026-2027-test-dates",
-    ogTitle: "SAT Dates UAE 2026–2027: Test Dates & Deadlines | Nitaq Academy",
-    ogDescription: "Official Digital SAT exam dates, registration deadlines, and center availability in Sharjah and Dubai for UAE students.",
+    ogTitle: "SAT Dates UAE 2027: Exam Dates, Deadlines & Fees | Nitaq Academy",
+    ogDescription: "Find the March, May and June 2027 SAT dates in the UAE, registration deadlines, fees in AED and score release dates. Plan your SAT preparation in Sharjah.",
     ogImage: "/images/sat_v2.webp",
     twitterCard: "summary_large_image",
     datePublished: "2026-10-15T08:00:00+04:00",
-    dateModified: "2026-10-15T08:00:00+04:00",
-    keywords: "sat dates uae, november sat date, october sat, when is november sat, sat dates 2027, sat registration deadline uae, digital sat dates sharjah, sat test centers dubai dates, sat fees aed",
+    dateModified: "2026-12-30",
+    keywords: "sat dates uae 2027, sat exam dates 2027, sat registration deadline uae, sat score release dates, sat fees aed",
     faqSchema: [
       {
-        question: "When is the November SAT in the UAE for 2026?",
-        answer: "The November Digital SAT takes place on Saturday, November 7, 2026. The regular registration deadline is October 23, 2026, and late registration closes on October 27, 2026."
+        "question": "When are the next SAT exam dates in the UAE in 2027?",
+        "answer": "The next scheduled international SAT dates are March 6, May 1 and June 5, 2027. Registration is subject to available seats."
       },
       {
-        question: "What is the total fee to take the Digital SAT in UAE in AED?",
-        answer: "The standard international Digital SAT fee is USD 111 (approximately AED 405), which includes the base exam fee of USD 68 and the International Regional Fee of USD 43."
+        "question": "How much does the SAT cost in the UAE?",
+        "answer": "Through June 2027, the standard international fee is USD 111 (approximately AED 408), including the regional fee. Late registration costs an additional USD 38; selected locations may charge another USD 24."
       },
       {
-        question: "When are Digital SAT test scores released in UAE?",
-        answer: "Digital SAT scores are released online 13 to 14 days after exam day via your personal College Board student account."
+        "question": "What if my preferred Sharjah or Dubai test center is full?",
+        "answer": "Check other dates or available centers through your College Board account. Availability varies by date and location."
+      },
+      {
+        "question": "When will SAT scores be released in 2027?",
+        "answer": "Spring score release dates are March 19, May 14 and June 21, 2027, respectively. Check the College Board score release schedule for updates."
+      },
+      {
+        "question": "Can I change my SAT test date after booking?",
+        "answer": "To change your test date, cancel your existing registration and register again. Cancellation fees apply; changing the test center alone costs USD 34."
       }
     ]
   },
@@ -465,56 +473,56 @@ export const seoRoutes = [
   },
   {
     path: "/article/how-to-register-for-sat-exam-uae-guide",
-    title: "How to Register for the Digital SAT in UAE (2026/2027 Step-by-Step Guide) | Nitaq Academy",
-    description: "Learn how to register for the Digital SAT in UAE. Step-by-step College Board registration guide, Sharjah & Dubai test centers, fees, Bluebook requirements, deadlines & tips.",
+    title: "SAT Registration UAE 2027: Steps, Dates & Fees | Nitaq Academy",
+    description: "Learn how to register for the Digital SAT in the UAE in 2027, check exam dates and fees, choose a test center and prepare your ID and Bluebook device.",
     canonical: "https://www.nitaqacademy.com/article/how-to-register-for-sat-exam-uae-guide",
-    ogTitle: "How to Register for the Digital SAT in UAE: Step-by-Step Guide | Nitaq Academy",
-    ogDescription: "Complete guide on how to register for the SAT in UAE: College Board account setup, choosing test centers in Sharjah & Dubai, fees in AED, photo requirements & Bluebook setup.",
+    ogTitle: "SAT Registration UAE 2027: Steps, Dates & Fees | Nitaq Academy",
+    ogDescription: "Learn how to register for the Digital SAT in the UAE in 2027, check exam dates and fees, choose a test center and prepare your ID and Bluebook device.",
     ogImage: "/images/sat_v2.webp",
     twitterCard: "summary_large_image",
     datePublished: "2026-10-08T08:00:00+04:00",
-    dateModified: "2026-10-08T08:00:00+04:00",
-    keywords: "how to register for sat in uae, how to register for sat, sat registration uae, sat registration sharjah, sat registration dubai, sat test dates uae 2026 2027, sat test centers sharjah dubai, college board registration uae, sat exam fee uae, bluebook sat setup, digital sat preparation sharjah, sat coaching sharjah, free sat diagnostic test, sat registration step by step, nitaq academy sat",
+    dateModified: "2026-12-30",
+    keywords: "sat registration uae, how to register for sat, sat exam fee uae, sat registration 2027, sat test centers sharjah dubai, bluebook setup",
     faqSchema: [
       {
-        question: "How do I register for the Digital SAT in the UAE?",
-        answer: "To register for the Digital SAT in the UAE, visit the official College Board website (satsuite.collegeboard.org), sign in or create an account, fill in your student and high school profile, select your preferred test date and UAE test center (in Sharjah, Dubai, or Abu Dhabi), upload a passport-compliant photo, and pay the registration fee via credit card."
+        "question": "How do I register for the Digital SAT in the UAE?",
+        "answer": "To register for the Digital SAT in the UAE, visit the official College Board website (satsuite.collegeboard.org), sign in or create an account, fill in your student and high school profile, select your preferred test date and UAE test center (in Sharjah, Dubai, or Abu Dhabi), upload a passport-compliant photo, and pay the registration fee via credit card."
       },
       {
-        question: "How much does the SAT exam cost in the UAE?",
-        answer: "The official College Board SAT registration fee for international students in the UAE is $68 (standard registration) plus a $43 international region fee, totaling $111 USD (approximately AED 408 to AED 410). If you register during the late registration window, an additional late fee of $34 applies."
+        "question": "How much does the SAT exam cost in the UAE?",
+        "answer": "The official College Board SAT registration fee for international students in the UAE is $68 (standard registration) plus a $43 international region fee, totaling $111 USD (approximately AED 408 to AED 410). Through June 2027, late registration adds $38 and selected test locations may charge another $24."
       },
       {
-        question: "What identification (ID) is required for SAT test day in UAE?",
-        answer: "Students testing in the UAE must present a valid, government-issued photo ID. An original valid Passport or an original UAE Federal Emirates ID card is mandatory. The first and last names on your ID must exactly match the name on your official SAT Admission Ticket."
+        "question": "What identification (ID) is required for SAT test day in UAE?",
+        "answer": "Students testing in the UAE need an acceptable original photo ID, such as a valid passport or national ID. Your name must match your admission ticket. Students traveling from another country may need a passport; confirm the official College Board ID rules."
       },
       {
-        question: "Can I take the Digital SAT on my own laptop or tablet?",
-        answer: "Yes. The Digital SAT is administered via the official Bluebook application, which can be installed on personal Windows laptops, Apple MacBooks, iPads, or school-managed Chromebooks. The Bluebook app must be downloaded and exam setup completed 1 to 5 days before test day."
+        "question": "Can I take the Digital SAT on my own laptop or tablet?",
+        "answer": "Yes. The Digital SAT is administered via the official Bluebook application, which can be installed on personal Windows laptops, Apple MacBooks, iPads, or school-managed Chromebooks. The Bluebook app must be downloaded and exam setup completed 1 to 5 days before test day."
       },
       {
-        question: "When should UAE high school students register for the SAT?",
-        answer: "We strongly recommend registering at least 5 to 8 weeks before your desired test date. Test centers in Sharjah (Al Majaz, Muwaileh) and Dubai fill up quickly for high-demand sessions like October, November, and March. Booking early ensures you secure your closest neighborhood test center."
+        "question": "When should UAE high school students register for the SAT?",
+        "answer": "Register early to improve your choice of date and location. Seat availability depends on the test date and center. If you need to borrow a device from College Board, register and request it at least 30 days before test day."
       },
       {
-        question: "What is the difference between registration deadlines and late registration?",
-        answer: "The regular registration deadline is typically 3 to 4 weeks prior to the test date. Late registration remains open for another 10 to 14 days, but incurs an extra $34 fee. After the late registration deadline passes, no further registrations or waitlists are permitted."
+        "question": "What is the difference between registration deadlines and late registration?",
+        "answer": "For March 6, May 1 and June 5, 2027, the regular deadlines are February 19, April 16 and May 21 respectively. Late deadlines are February 23, April 20 and May 25; the additional fee is $38. Deadlines are 11:59 p.m. US Eastern Time."
       },
       {
-        question: "How can I change my SAT test center or test date after registering?",
-        answer: "You can change your test center or reschedule your test date by logging into your College Board account and selecting 'Change Registration'. Note that College Board charges a $29 change fee, and seat availability at your new chosen center is not guaranteed."
+        "question": "How can I change my SAT test center or test date after registering?",
+        "answer": "Changing the test center costs $34 and depends on seat availability. To change the test date, cancel your existing registration and register again; cancellation fees apply."
       },
       {
-        question: "What should I do immediately after completing SAT registration?",
-        answer: "Immediately after registering, establish your baseline score by taking a free diagnostic assessment. At Nitaq Academy in Sharjah, we provide a 24-question adaptive Digital SAT diagnostic assessment that breaks down your strengths across Algebra, Advanced Math, and Reading & Writing to build a targeted preparation plan."
+        "question": "What should I do immediately after completing SAT registration?",
+        "answer": "Immediately after registering, establish your baseline score by taking a free diagnostic assessment. At Nitaq Academy in Sharjah, we provide a 24-question adaptive Digital SAT diagnostic assessment that breaks down your strengths across Algebra, Advanced Math, and Reading & Writing to build a targeted preparation plan."
       },
       {
-        question: "Are calculators provided at UAE test centers, or can I use Desmos?",
-        answer: "The Digital SAT exam software (Bluebook) comes with a built-in full-featured Desmos graphing calculator directly on your testing screen for all Math questions. You may also bring an approved handheld graphing or scientific calculator as a backup."
+        "question": "Are calculators provided at UAE test centers, or can I use Desmos?",
+        "answer": "The Digital SAT exam software (Bluebook) comes with a built-in full-featured Desmos graphing calculator directly on your testing screen for all Math questions. You may also bring an approved handheld graphing or scientific calculator as a backup."
       },
       {
-        question: "How long are SAT scores valid for university admissions in the UAE?",
-        answer: "Official SAT scores are valid for 5 years. UAE universities such as American University of Sharjah (AUS), Khalifa University, University of Sharjah, and NYU Abu Dhabi accept scores from tests taken within their respective admission guidelines."
+        "question": "How long are SAT scores valid for university admissions in the UAE?",
+        "answer": "Score acceptance and recency requirements vary by university and program. Confirm the policy directly with your intended university."
       }
     ]
   },
@@ -1283,14 +1291,14 @@ export const seoRoutes = [
   },
   {
     path: "/sat-preparation-sharjah",
-    title: "SAT Preparation in Sharjah | Digital SAT Classes | Nitaq Academy",
-    description: "Prepare for the SAT in Sharjah with Nitaq Academy. Explore SAT preparation classes, Math and English support, practice tests, and personalized guidance.",
+    title: "SAT Coaching & Preparation in Sharjah | Nitaq Academy",
+    description: "Prepare for the Digital SAT in Sharjah with Math and Reading & Writing classes, practice tests and personalized guidance at Nitaq Academy.",
     canonical: "https://www.nitaqacademy.com/sat-preparation-sharjah",
-    ogTitle: "SAT Preparation in Sharjah | Digital SAT Classes | Nitaq Academy",
-    ogDescription: "Prepare for the SAT in Sharjah with Nitaq Academy. Explore SAT preparation classes, Math and English support, practice tests, and personalized guidance.",
+    ogTitle: "SAT Coaching & Preparation in Sharjah | Nitaq Academy",
+    ogDescription: "Prepare for the Digital SAT in Sharjah with Math and Reading & Writing classes, practice tests and personalized guidance at Nitaq Academy.",
     ogImage: "/images/og-sat.png",
     twitterCard: "summary_large_image",
-    keywords: "sat preparation in sharjah, sat classes sharjah, digital sat sharjah, sat preparation near al majaz, sat practice tests sharjah, sat math english preparation, nitaq academy",
+    keywords: "sat coaching sharjah, sat preparation sharjah, digital sat classes sharjah, sat math reading writing, sat practice tests",
     courseSchema: {
         name: 'Digital SAT Course & Classes in Sharjah',
         description: 'Score 1400+ on the Digital SAT with Nitaq Academy\'s premier SAT course and classes in Sharjah (Al Majaz 3). Small batches, weekend schedules, adaptive Bluebook mock tests, Desmos shortcuts. SPEA Authorized & UAE Govt Attested.',
@@ -2840,14 +2848,14 @@ export const seoRoutes = [
   },
   {
     path: "/courses/professional-digital-marketing-course-sharjah-uae",
-    title: "Digital Marketing Course in Sharjah | Nitaq Academy",
-    description: "Become a certified digital marketer with practical training in SEO, Google Ads, Meta Ads & AI at Nitaq Academy in Al Majaz 3, Sharjah.",
+    title: "Digital Marketing Course in Sharjah: SEO, Ads & AI | Nitaq Academy",
+    description: "Learn SEO, Google Ads, Meta Ads, web analytics and AI marketing in Sharjah. Explore the syllabus and speak with Nitaq Academy admissions.",
     canonical: "https://www.nitaqacademy.com/courses/professional-digital-marketing-course-sharjah-uae",
-    ogTitle: "Digital Marketing Course in Sharjah | Nitaq Academy",
-    ogDescription: "Become a certified digital marketer with practical training in SEO, Google Ads, Meta Ads & AI at Nitaq Academy in Al Majaz 3, Sharjah.",
+    ogTitle: "Digital Marketing Course in Sharjah: SEO, Ads & AI | Nitaq Academy",
+    ogDescription: "Learn SEO, Google Ads, Meta Ads, web analytics and AI marketing in Sharjah. Explore the syllabus and speak with Nitaq Academy admissions.",
     ogImage: "/images/digital_marketing_v2.webp",
     twitterCard: "summary_large_image",
-    keywords: "digital marketing course sharjah, seo training uae, google ads classes, social media marketing sharjah, nitaq academy",
+    keywords: "digital marketing course sharjah, seo course sharjah, google ads training sharjah, meta ads course, ai marketing training",
     courseSchema: {
         name: "Professional Digital Marketing Course in Sharjah, UAE",
         description: "Master SEO, Google Ads, Social Media Marketing, PPC campaigns, AI Marketing, and Web Analytics. Practical hands-on training in Sharjah.",
