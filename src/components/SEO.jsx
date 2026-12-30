@@ -5,7 +5,7 @@ import { LANGUAGES, langFromPath, stripLangPrefix, localizePath } from '../i18n/
 import { isArabicPublished } from '../i18n/published';
 
 const SITE_URL = 'https://www.nitaqacademy.com';
-const REVIEWED_COURSE_SCHEMA_PATHS = new Set(['/sat-preparation-sharjah', '/sat-preparation-dubai']);
+const REVIEWED_COURSE_SCHEMA_PATHS = new Set(['/sat-preparation-sharjah', '/sat-preparation-dubai', '/spanish', '/spoken-english', '/spoken-arabic', '/german']);
 const NOINDEX_PATHS = [/^\/admin(?:\/|$)/, /^\/sat\/(?:results|diagnostic\/results|diagnostic\/quiz|diagnostic\/math-report)/, /^\/verify(?:-|\/|$)/, /^\/enquiry$/, /^\/ig\//, /thank-you$/];
 
 const SOCIAL_PROFILES = [
