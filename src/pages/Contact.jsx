@@ -94,9 +94,9 @@ const Contact = () => {
                                         <h4 style={{ fontSize: '1.2rem', color: '#0f172a', marginBottom: '5px' }}>{isAr ? 'ساعات العمل' : 'Working Hours'}</h4>
                                         <p style={{ color: '#64748b', lineHeight: 1.5 }}>
                                             {isAr ? (
-                                                <>من الإثنين إلى السبت: 9:00 صباحاً - 9:00 مساءً<br />الأحد: مغلق</>
+                                                <>يومياً: 9:00 صباحاً - 8:00 مساءً</>
                                             ) : (
-                                                <>Monday - Saturday: 9:00 AM - 9:00 PM<br />Sunday: Closed</>
+                                                <>Every day: 9:00 AM - 8:00 PM</>
                                             )}
                                         </p>
                                     </div>

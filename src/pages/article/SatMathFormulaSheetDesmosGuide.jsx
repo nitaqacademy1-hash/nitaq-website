@@ -21,14 +21,14 @@ const SatMathFormulaSheetDesmosGuide = () => {
       title: '1. Instant Systems of Equations (Intersection Points)',
       category: 'Algebra & Functions',
       problem: 'Find the solution (x, y) to: 3x - 2y = 14 and 5x + 4y = 6',
-      desmosMethod: 'Type both equations directly into lines 1 and 2 in Desmos. Click the gray dot at the intersection. Desmos automatically labels (3, -2.25). No substitution or elimination needed.',
+      desmosMethod: 'Type both equations directly into lines 1 and 2 in Desmos. Click the gray dot at the intersection. The intersection is (34/11, -26/11), approximately (3.091, -2.364). Substitute both values into the original equations to check. No substitution or elimination needed.',
       timeSaved: 'Saves 60–90 seconds per question'
     },
     {
       title: '2. Solving Single-Variable Equations Without Algebra',
       category: 'Algebra',
       problem: 'Solve for x: 4(2x - 5) + 3 = 7(x + 2) - 19',
-      desmosMethod: 'Method A: Type 4(2x - 5) + 3 = 7(x + 2) - 19 directly. Desmos plots a vertical line at the exact value of x. Read the x-intercept.\nMethod B: Type y = 4(2x - 5) + 3 and y = 7(x + 2) - 19, then find the intersection x-coordinate.',
+      desmosMethod: 'Method A: Type 4(2x - 5) + 3 = 7(x + 2) - 19 directly. Desmos plots a vertical line at x = 12. Read the x-intercept and check by substitution.\nMethod B: Type y = 4(2x - 5) + 3 and y = 7(x + 2) - 19, then find the intersection x-coordinate.',
       timeSaved: 'Eliminates careless algebraic sign errors'
     },
     {
@@ -50,7 +50,7 @@ const SatMathFormulaSheetDesmosGuide = () => {
       category: 'Functions',
       problem: 'If f(x) = 3x² - 5x + 2 and g(x) = 2x - 1, find f(g(4)).',
       desmosMethod: 'Line 1: f(x) = 3x^2 - 5x + 2\nLine 2: g(x) = 2x - 1\nLine 3: f(g(4))\nDesmos computes and outputs 114 instantly. No manual expansion or arithmetic errors.',
-      timeSaved: '100% calculation accuracy guarantee'
+      timeSaved: 'Reduces manual arithmetic; check the input and result'
     },
     {
       title: '6. Circle Center & Radius Identification',

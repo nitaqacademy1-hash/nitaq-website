@@ -86,7 +86,7 @@ const SEO = ({ title, description, faqSchema, ogTitle, ogDescription, ogImage, n
           '@type': 'OpeningHoursSpecification',
           dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
           opens: '09:00',
-          closes: '21:30'
+          closes: '20:00'
         }
       ],
       priceRange: 'AED 1200 - AED 4800',
