@@ -3148,22 +3148,35 @@ export const seoRoutes = [
   },
   {
     path: "/article/best-digital-marketing-course-uae",
-    title: "Best Digital Marketing Course in the UAE 2026 | Nitaq Academy",
-    description: "Compare the best digital marketing courses in the UAE: curriculum, certifications from Google and Meta, fees, and what to look for before you enrol.",
+    title: "Digital Marketing Course in UAE: 2027 Syllabus, Fees & Checklist | Nitaq Academy",
+    description: "Compare digital marketing courses in Sharjah and the UAE in 2027. Learn what to check about SEO, Google Ads, Meta Ads, AI, fees, certificates and practical training.",
     canonical: "https://www.nitaqacademy.com/article/best-digital-marketing-course-uae",
-    ogTitle: "Best Digital Marketing Course in the UAE 2026",
-    ogDescription: "Curriculum, Google & Meta certifications, fees, and what to check before enrolling in a UAE digital marketing course.",
+    ogTitle: "Digital Marketing Course in UAE: 2027 Syllabus, Fees & Checklist | Nitaq Academy",
+    ogDescription: "Compare digital marketing courses in Sharjah and the UAE in 2027. Learn what to check about SEO, Google Ads, Meta Ads, AI, fees, certificates and practical training.",
     ogImage: "/images/course-marketing.webp",
     twitterCard: "summary_large_image",
     courseSchema: null,
+    dateModified: "2026-12-30",
     faqSchema: [
       {
-        question: "What should I look for in a UAE digital marketing course?",
-        answer: "Prioritize courses offering hands-on campaign execution with real advertising budgets, preparation for official Google and Meta certifications, mentorship by active UAE digital practitioners, and SPEA authorization."
+        "question": "What should a digital marketing course in the UAE include?",
+        "answer": "Look for SEO, Google Ads, Meta Ads, content strategy, analytics and practical exercises. Ask for a written syllabus and examples of work you will complete."
       },
       {
-        question: "What is the fee for digital marketing courses in the UAE?",
-        answer: "Fees typically range between AED 2,500 and AED 5,000 for comprehensive 30 to 60-hour programs covering SEO, paid advertising, and social media marketing."
+        "question": "How much does a digital marketing course in Sharjah cost?",
+        "answer": "Fees depend on hours, delivery format, tools and the amount of instructor support. Ask for a written total price including VAT and any extra assessment or certification costs. Contact Nitaq Academy admissions for the current fee."
+      },
+      {
+        "question": "Can beginners learn digital marketing?",
+        "answer": "Yes. A beginner-friendly course should cover marketing fundamentals before introducing ad platforms, SEO, analytics and campaign projects."
+      },
+      {
+        "question": "Does completing a course automatically give me Google Ads certification?",
+        "answer": "No. Google Ads certification requires passing Google's relevant Skillshop assessment. Ask whether the training provider supports preparation and whether any certificate is issued by the institute or an external organization."
+      },
+      {
+        "question": "Where can I study digital marketing in Sharjah?",
+        "answer": "Nitaq Academy is in Abu Khamseen Tower, Office F103, Floor F1, Al Majaz 3, Sharjah. Its course covers SEO, Google Ads, Meta Ads, web analytics and generative AI. Contact admissions for available batches and fees."
       }
     ]
   },
