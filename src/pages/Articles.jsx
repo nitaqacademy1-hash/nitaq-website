@@ -6,6 +6,17 @@ import { Calendar, User, ArrowRight, ExternalLink, Filter, Search } from 'lucide
 
 const articles = [
 {
+    "id": 48,
+    "title": "Private or Group English Classes in Sharjah: Which Should You Choose?",
+    "excerpt": "Compare private and group spoken English classes in Sharjah. Learn which format fits your level, work schedule and speaking goals, and enquire about Nitaq Academy.",
+    "category": "Career & Courses",
+    "path": "/article/private-vs-group-english-classes-sharjah",
+    "coursePath": "/spoken-english",
+    "courseLabel": "English Courses",
+    "date": "January 4, 2027",
+    "image": "/images/course_english_spoken.webp"
+},
+{
     "id": 47,
     "title": "March 2027 SAT: 8-Week Study Plan for UAE Students",
     "excerpt": "Preparing for the March 6, 2027 SAT in the UAE? Follow an eight-week study plan, practice with Bluebook, review Math and Reading & Writing, and plan registration.",
