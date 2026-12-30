@@ -114,6 +114,7 @@ const HowToRegisterForSatGuide = lazy(() => import('./pages/article/HowToRegiste
 const SatGrammarRulesGuide = lazy(() => import('./pages/article/SatGrammarRulesGuide'));
 const SatMathFormulaSheetDesmosGuide = lazy(() => import('./pages/article/SatMathFormulaSheetDesmosGuide'));
 const SatTestCentersUaeGuide = lazy(() => import('./pages/article/SatTestCentersUaeGuide'));
+const PrivateVsGroupEnglish = lazy(() => import('./pages/article/PrivateVsGroupEnglish'));
 const MarchSatStudyPlan = lazy(() => import('./pages/article/MarchSatStudyPlan'));
 const SatDatesUaeGuide = lazy(() => import('./pages/article/SatDatesUaeGuide'));
 const BluebookSatGuide = lazy(() => import('./pages/article/BluebookSatGuide'));
@@ -321,6 +322,7 @@ function LocalizedRoutes() {
         <Route path="article/sat-grammar-rules-digital-reading-writing-guide" element={<SatGrammarRulesGuide />} />
         <Route path="article/sat-math-formula-sheet-desmos-calculator-guide" element={<SatMathFormulaSheetDesmosGuide />} />
         <Route path="article/sat-test-centers-uae-sharjah-dubai-guide" element={<SatTestCentersUaeGuide />} />
+        <Route path="article/private-vs-group-english-classes-sharjah" element={<PrivateVsGroupEnglish />} />
         <Route path="article/march-sat-2027-study-plan-uae" element={<MarchSatStudyPlan />} />
         <Route path="article/sat-dates-uae-2026-2027-test-dates" element={<SatDatesUaeGuide />} />
         <Route path="article/bluebook-sat-guide-digital-exam-app" element={<BluebookSatGuide />} />
