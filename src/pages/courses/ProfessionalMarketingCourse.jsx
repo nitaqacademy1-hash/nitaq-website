@@ -1,5 +1,6 @@
 import CourseLayout from '../../components/CourseLayout';
 import SEO from '../../components/SEO';
+import { Link } from '../../i18n/Link';
 import WhyNitaq from '../../components/WhyNitaq';
 
 const ProfessionalMarketingCourse = () => {
@@ -30,6 +31,7 @@ const ProfessionalMarketingCourse = () => {
                         <p style={{ marginBottom: '15px' }}>
                             Nitaq Academy presents a practical and strategic <strong>Marketing Fundamentals Course</strong> designed for beginners, entrepreneurs, content creators, and aspiring marketers who want to understand modern marketing in a professional and real-world way.
                         </p>
+                        <p style={{ marginBottom: '15px' }}>Interested specifically in SEO, Google Ads, Meta Ads and campaign analytics? Explore our dedicated <Link to="/courses/professional-digital-marketing-course-sharjah-uae">digital marketing course in Sharjah</Link>. This marketing fundamentals programme focuses on strategy, customer psychology and branding.</p>
                         <ul className="styled-list">
                             <li><strong>Offline classroom training</strong> in Sharjah, UAE</li>
                             <li><strong>Live online sessions</strong> accessible from anywhere</li>
