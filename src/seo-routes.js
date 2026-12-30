@@ -2,6 +2,41 @@ import { languageCourses } from './data/languageCourseContent.js';
 
 export const seoRoutes = [
 {
+  "path": "/article/private-vs-group-english-classes-sharjah",
+  "title": "Private or Group English Classes in Sharjah: Which Should You Choose? | Nitaq Academy",
+  "description": "Compare private and group spoken English classes in Sharjah. Learn which format fits your level, work schedule and speaking goals, and enquire about Nitaq Academy.",
+  "canonical": "https://www.nitaqacademy.com/article/private-vs-group-english-classes-sharjah",
+  "ogTitle": "Private or Group English Classes in Sharjah: Which Should You Choose?",
+  "ogDescription": "Compare private and group spoken English classes in Sharjah. Learn which format fits your level, work schedule and speaking goals, and enquire about Nitaq Academy.",
+  "ogImage": "/images/course_english_spoken.webp",
+  "twitterCard": "summary_large_image",
+  "datePublished": "2027-01-04",
+  "dateModified": "2027-01-04",
+  "keywords": "private English classes Sharjah, group English classes Sharjah, one to one English lessons Sharjah, spoken English for adults Sharjah, English conversation classes Sharjah",
+  "faqSchema": [
+    {
+      "question": "Are private English classes better than group classes?",
+      "answer": "Neither is automatically better. Private classes can focus on your specific needs and pace, while group classes offer opportunities to practise with other learners. Consider your starting level, goals and preferred schedule."
+    },
+    {
+      "question": "Can beginners join group English classes in Sharjah?",
+      "answer": "Yes, a beginner-level group can be suitable when the lessons match your current level. Ask admissions about the appropriate group and availability."
+    },
+    {
+      "question": "How many hours are included in Nitaq Academy’s spoken English plan?",
+      "answer": "The regular monthly spoken English plan includes 12 training hours. Ask admissions to confirm the current group or private schedule for your preferred format."
+    },
+    {
+      "question": "Can I study English to prepare for job interviews?",
+      "answer": "Yes. Nitaq Academy’s spoken English course includes practice for interviews, workplace communication and everyday conversations. Discuss your specific goal when enquiring."
+    },
+    {
+      "question": "How much do private and group spoken English classes cost?",
+      "answer": "Contact Nitaq Academy admissions for current fees, batch availability and training options. Fees are not listed publicly."
+    }
+  ]
+},
+{
   "path": "/article/march-sat-2027-study-plan-uae",
   "title": "March 2027 SAT: 8-Week Study Plan for UAE Students | Nitaq Academy",
   "description": "Preparing for the March 6, 2027 SAT in the UAE? Follow an eight-week study plan, practice with Bluebook, review Math and Reading & Writing, and plan registration.",
