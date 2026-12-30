@@ -423,7 +423,7 @@ export default function LeadPopupModal() {
       if (dismissedPathRef.current !== courseInfo.path) {
         const timer = setTimeout(() => {
           setIsOpen(true);
-        }, 1400); // Friendly 1.4s delay so page renders smoothly
+        }, 30000); // Allow visitors 30 seconds to explore before showing the enquiry popup
 
         return () => clearTimeout(timer);
       }
