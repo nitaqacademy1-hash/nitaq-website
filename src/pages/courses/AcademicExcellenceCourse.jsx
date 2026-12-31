@@ -621,10 +621,6 @@ export default function AcademicExcellenceCourse() {
                   <span className="nh-dot" />
                   {c.heroEyebrow}
                 </p>
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '5px', fontSize: '0.78rem', color: '#166534', background: '#dcfce7', border: '1px solid #bbf7d0', padding: '3px 12px', borderRadius: '100px', fontWeight: 700 }}>
-                  <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#22c55e' }} />
-                  <time dateTime="2026-10-21">{lang === 'ar' ? 'آخر تحديث: أكتوبر 2026 • 2026–2027' : 'Updated: October 2026 • 2026–2027 Academic Year'}</time>
-                </span>
               </div>
 
               <h1 className="lt-hero-title">
