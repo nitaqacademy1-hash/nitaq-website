@@ -628,11 +628,6 @@ const SATDiagnosticSection = ({ className = '', showBreadcrumb = false, onStartC
               </nav>
             )}
 
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.8rem', color: '#166534', background: '#dcfce7', border: '1px solid #bbf7d0', padding: '4px 12px', borderRadius: '100px', fontWeight: 700, marginBottom: '14px', width: 'fit-content' }}>
-              <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#22c55e' }} />
-              <time dateTime="2026-10-21">{isAr ? 'محدث للعام الأكاديمي 2026–2027 (أكتوبر 2026)' : 'Updated for 2026–2027 Academic Year (October 2026)'}</time>
-            </div>
-
             <Heading className="sat-hero-heading" id="sat-hero-heading">
               {isAr ? (
                 <>التقييم التشخيصي المجاني <br /><span className="sat-hero-heading-gradient">لاختبار Digital SAT</span></>
