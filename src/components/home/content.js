@@ -1,13 +1,13 @@
-export const programPaths = ['/sat-preparation-sharjah', '/academic-excellence', '/language-trainings', '/courses'];
+export const programPaths = ['/sat-preparation-sharjah', '/courses/professional-digital-marketing-course-sharjah-uae', '/ai-course', '/language-trainings'];
 export const contact = { phone: '+971527569908', mobile: '+971527569908', email: 'info@nitaqacademy.com' };
 export const homeCopy = {
   en: {
-    eyebrow: 'EDUCATION & TRAINING IN AL MAJAZ 3, SHARJAH', title: ['SAT Prep, School Tuition &', 'Training Courses in Sharjah'],
+    eyebrow: 'EDUCATION & TRAINING IN AL MAJAZ 3, SHARJAH', title: ['Build your skills.', 'Grow your future.'],
     lastUpdated: 'Updated: October 2026 • 2026–2027 Academic Year',
-    intro: 'Build academic excellence and professional competence with structured SAT preparation, school subject tuition (IGCSE, CBSE, IB), practical language courses, and accredited corporate & finance certifications at Nitaq Academy in Al Majaz 3, Sharjah.',
+    intro: 'Prepare for SAT & IELTS, learn digital marketing and e-commerce, explore artificial intelligence courses or develop language skills at Nitaq Academy in Al Majaz 3, Sharjah.',
     explore: 'Explore Our Programs', admissions: 'Speak with Admissions', call: 'Call Admissions', book: 'Start Free SAT Diagnostic', view: 'View Programs',
     trust: ['Diagnostic-led guidance', 'Experienced tutors', 'Small-group learning'],
-    highlights: [['SAT & School Tuition', 'IGCSE, CBSE & IB support'], ['Languages & Tech', 'Arabic, English, AI & Finance'], ['Al Majaz 3', 'Sharjah Campus & Online']],
+    highlights: [['SAT & IELTS', 'Test preparation'], ['Digital Marketing & E-commerce', 'Digital business skills'], ['AI Courses', 'Artificial intelligence'], ['Language Training', 'English, Arabic, German & more']],
     journey: 'FROM POTENTIAL TO PROGRESS', scroll: 'Scroll to explore', skip: 'Skip to programs', start: 'Your next chapter starts here.',
     stages: [
       ['The foundation', 'Build the foundation for better results.', 'Every meaningful step forward starts with understanding where you are.'],
@@ -22,10 +22,10 @@ export const homeCopy = {
     tutor: 'Expert Tutors', tutorSub: 'Guided learning · Personalized support', practice: 'FOCUSED PRACTICE', question: 'One question. A clearer understanding.', completion: 'Practice, reflect, improve', readiness: 'SAT readiness', example: 'Example learning progression · Not actual results', success: 'A clearer path forward',
     programsEyebrow: 'FIND YOUR DIRECTION', programsTitle: 'Programs designed\naround your goals.', programsIntro: 'An ambitious next step. A stronger foundation. Whatever your goal, start with the right support.',
     programs: [
-      ['SAT Preparation', 'Digital SAT Math and Reading & Writing, with targeted practice based on your starting level.', 'Digital SAT · Strategy · Practice', 'High school student studying Digital SAT on laptop at study desk', 'Explore SAT Preparation'],
-      ['Subject Tuition', "Focused support for your child's subjects, curriculum and upcoming assessments.", 'Maths · Science · Academic support', 'Professional tutor helping high school student with math in classroom', 'Find Subject Support'],
-      ['Language Training', 'Build practical communication skills or prepare for your chosen language exam.', 'English · Arabic · Spanish', 'Diverse learners in an interactive language seminar room', 'Find Your Language Course'],
-      ['Professional Courses', 'Explore accredited career, corporate finance, AI, and business technology courses.', 'Professional · Business · Tech', 'Working professionals attending an executive training workshop in UAE', 'Explore All Courses'],
+      ['SAT & Test Preparation', 'Prepare for Digital SAT and IELTS with structured practice and guidance.', 'Digital SAT · IELTS', '', 'Explore SAT preparation'],
+      ['Digital Marketing & E-commerce', 'Develop practical skills in online marketing and e-commerce to support business and career growth.', 'Digital marketing · E-commerce', '', 'Explore digital marketing'],
+      ['AI Courses', 'Explore practical artificial intelligence tools and applications for your learning and career goals.', 'Artificial intelligence', '', 'Explore AI courses'],
+      ['Language Training', 'Build practical communication skills for work, study and everyday life.', 'English · Arabic · German · Spanish · French', '', 'Explore language training'],
     ],
     discover: 'Discover program',
     trustedTitle: 'EDUCATION & EXAM REFERENCES',
@@ -110,10 +110,10 @@ export const homeCopy = {
     footerLine: 'A clearer path from potential to progress.', academy: 'Academy', contact: 'Get in touch', about: 'About Nitaq', resources: 'Learning resources', privacy: 'Privacy policy', terms: 'Terms & conditions', rights: 'All rights reserved.', menu: 'Open navigation', close: 'Close navigation', studentAlt: 'Focused university-age student studying at a modern desk with an open book, notebook and laptop',
   },
   ar: {
-    eyebrow: 'التعليم والتدريب المهني في المجاز 3، الشارقة', title: ['تحضير SAT والدروس المدرسية و', 'الدورات المهنية في الشارقة'],
+    eyebrow: 'التعليم والتدريب المهني في المجاز 3، الشارقة', title: ['طوّر مهاراتك.', 'وانطلق نحو مستقبلك.'],
     lastUpdated: 'آخر تحديث: أكتوبر 2026 • العام الأكاديمي 2026–2027',
-    intro: 'ابنِ تفوقك الأكاديمي ومهاراتك المهنية عبر التحضير لاختبار SAT، ودروس التقوية المدرسية (IGCSE وCBSE وIB)، ودورات اللغات، والشهادات المهنية المعتمدة في أكاديمية نطاق بالمجاز 3، الشارقة.',
-    explore: 'استكشف برامجنا', admissions: 'تحدث مع القبول', call: 'اتصل بالقبول', book: 'ابدأ تقييم SAT المجاني', view: 'عرض البرامج', trust: ['إرشاد يبدأ بالتقييم', 'مدرسون ذوو خبرة', 'مجموعات صغيرة'], highlights: [['SAT والدروس المدرسية', 'دعم مناهج IGCSE وCBSE وIB'], ['اللغات والتقنية', 'العربية، الإنجليزية، الذكاء الاصطناعي والمالية'], ['المجاز 3', 'مقر الشارقة وعبر الإنترنت']],
+    intro: 'استعد لاختباري SAT وIELTS، وتعلّم التسويق الرقمي والتجارة الإلكترونية، واستكشف دورات الذكاء الاصطناعي أو طوّر مهاراتك اللغوية في أكاديمية نطاق بالمجاز 3، الشارقة.',
+    explore: 'استكشف برامجنا', admissions: 'تحدث مع القبول', call: 'اتصل بالقبول', book: 'ابدأ تقييم SAT المجاني', view: 'عرض البرامج', trust: ['إرشاد يبدأ بالتقييم', 'مدرسون ذوو خبرة', 'مجموعات صغيرة'], highlights: [['SAT وIELTS', 'التحضير للاختبارات'], ['التسويق الرقمي والتجارة الإلكترونية', 'مهارات الأعمال الرقمية'], ['دورات الذكاء الاصطناعي', 'الذكاء الاصطناعي'], ['تدريب اللغات', 'الإنجليزية والعربية والألمانية وغيرها']],
     journey: 'من الإمكانات إلى التقدّم', scroll: 'مرّر للاستكشاف', skip: 'انتقل إلى البرامج', start: 'فصلك القادم يبدأ هنا.',
     stages: [
       ['الأساس', 'ابنِ أساساً لنتائج أفضل.', 'تبدأ كل خطوة مهمة بفهم مستواك الحالي.'], ['التقييم التشخيصي', 'الوضوح أولاً.', 'افهم مستواك الحالي قبل تحديد الخطوة التالية.'], ['خطة تعلّم مخصصة', 'خطة تعلّم مصممة لك.', 'أهدافك ومستواك ومسار واضح يناسبك.'], ['التعلّم المركّز', 'تعلّم بتركيز.', 'افهم بعمق مع مدرسين ذوي خبرة ودعم فردي.'], ['التدريب الموجّه', 'تدرّب بهدف.', 'حوّل الفهم إلى ثقة، سؤالاً بعد سؤال.'], ['متابعة التقدّم', 'تقدّم يمكنك رؤيته.', 'تابع تحسّنك وحدّد أولوياتك من خلال الملاحظات المنتظمة.'], ['خطوتك القادمة', 'هل أنت مستعد لخطوتك التالية؟', 'ابدأ مع أكاديمية نطاق وابنِ مساراً أوضح نحو أهدافك الأكاديمية.'],
@@ -121,10 +121,10 @@ export const homeCopy = {
     diagnostic: 'التقييم', strengths: 'تحديد نقاط القوة', focus: 'تحديد مجالات التحسين', pathway: 'مسار تعلّمك', subjects: ['SAT', 'الإنجليزية', 'الرياضيات', 'العلوم'], tutor: 'مدرسون خبراء', tutorSub: 'تعلّم موجّه · دعم مخصص', practice: 'تدريب مركّز', question: 'سؤال واحد. فهم أوضح.', completion: 'تدرّب، تأمل، تحسّن', readiness: 'الاستعداد لاختبار SAT', example: 'مثال توضيحي للتقدّم · ليس نتائج فعلية', success: 'مسار أوضح إلى الأمام',
     programsEyebrow: 'اكتشف اتجاهك', programsTitle: 'برامج مصممة\nحول أهدافك.', programsIntro: 'خطوة طموحة وأساس أقوى. مهما كان هدفك، ابدأ بالدعم المناسب.',
     programs: [
-      ['التحضير لاختبار SAT', 'استعد بثقة لاختبار SAT الرقمي مع استراتيجيات وتدريب موجّه وملاحظات واضحة.', 'SAT الرقمي · استراتيجيات · تدريب', 'طالبة تستعد لاختبار SAT الرقمي عبر الحاسوب', 'استكشف التحضير لاختبار SAT'],
-      ['الدروس الأكاديمية', 'عزّز فهمك للمفاهيم الصعبة مع دعم أكاديمي مركّز لطلاب المدارس والجامعات.', 'الرياضيات · العلوم · دعم أكاديمي', 'مدرّس يساعد طالباً في حل مسائل الرياضيات والعلوم', 'استكشف الدروس الأكاديمية'],
-      ['تدريب اللغات', 'طوّر تواصلك للدراسة والعمل والحياة اليومية من خلال تعلّم عملي.', 'الإنجليزية · العربية · الإسبانية', 'متعلّمون يتدربون على مهارات المحادثة التفاعلية', 'استكشف تدريب اللغات'],
-      ['الدورات المهنية', 'اكتشف البرامج المهنية المعتمدة في المالية والضرائب والذكاء الاصطناعي وإدارة الأعمال.', 'المهارات المهنية · الأعمال · التقنية', 'مهنيون يشاركون في ورشة تدريبية تنفيذية معاصرة', 'استكشف جميع الدورات']
+      ['SAT والتحضير للاختبارات', 'استعد لاختباري SAT الرقمي وIELTS من خلال التدريب المنظم والإرشاد.', 'SAT الرقمي · IELTS', '', 'استكشف التحضير لاختبار SAT'],
+      ['التسويق الرقمي والتجارة الإلكترونية', 'طوّر مهارات التسويق الرقمي والتجارة الإلكترونية لدعم الأعمال والمسار المهني.', 'التسويق الرقمي · التجارة الإلكترونية', '', 'استكشف التسويق الرقمي'],
+      ['دورات الذكاء الاصطناعي', 'استكشف أدوات الذكاء الاصطناعي وتطبيقاته العملية لدعم أهدافك التعليمية والمهنية.', 'الذكاء الاصطناعي', '', 'استكشف دورات الذكاء الاصطناعي'],
+      ['تدريب اللغات', 'طوّر مهارات التواصل للدراسة والعمل والحياة اليومية.', 'الإنجليزية · العربية · الألمانية · الإسبانية · الفرنسية', '', 'استكشف تدريب اللغات'],
     ],
     discover: 'عرض تفاصيل البرنامج',
     trustedTitle: 'جهات تعليمية واختبارات ذات صلة',

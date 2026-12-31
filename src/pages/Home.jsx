@@ -53,7 +53,7 @@ export default function Home() {
 
   return (
     <div className="nitaq-home" ref={root} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
-      <SEO ogImage="/nitaq/hero/student-desk.webp" />
+      <SEO ogImage="/nitaq/hero/learning-to-career.webp" />
       <a className="nh-keyboard-skip" href="#programs">{c.skip}</a>
       <Header />
       <main>

@@ -1,204 +1,45 @@
-import { useState, useEffect, useRef } from 'react';
-import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
+import { GraduationCap, ShoppingCart, BrainCircuit, Languages, ArrowUpRight } from 'lucide-react';
 import { Link } from '../../i18n/Link';
+import { useLanguage } from '../../i18n/context';
 
-const programMedia = {
-  sat: { full: '/nitaq/courses/sat.webp', small: '/nitaq/courses/sat-480.webp', path: '/sat-preparation-sharjah' },
-  tuition: { full: '/nitaq/courses/tuition.webp', small: '/nitaq/courses/tuition-480.webp', path: '/academic-excellence' },
-  languages: { full: '/nitaq/courses/languages.webp', small: '/nitaq/courses/languages-480.webp', path: '/language-trainings' },
-  courses: { full: '/nitaq/courses/courses.webp', small: '/nitaq/courses/courses-480.webp', path: '/courses' }
-};
-
-function getProgramInfo(title) {
-  if (title.includes('SAT') || title.includes('التحضير')) return programMedia.sat;
-  if (title.includes('Subject') || title.includes('الأكاديمية')) return programMedia.tuition;
-  if (title.includes('Language') || title.includes('اللغات')) return programMedia.languages;
-  return programMedia.courses;
-}
+const icons = [GraduationCap, ShoppingCart, BrainCircuit, Languages];
+const courses = [
+  [['/sat-preparation-sharjah', 'Digital SAT', 'SAT الرقمي'], ['/ielts-course', 'IELTS', 'IELTS']],
+  [['/courses/professional-digital-marketing-course-sharjah-uae', 'Digital Marketing & E-commerce', 'التسويق الرقمي والتجارة الإلكترونية']],
+  [['/ai-course', 'Artificial Intelligence', 'الذكاء الاصطناعي'], ['/ai-robotics-kids', 'AI & Robotics for Kids', 'الذكاء الاصطناعي والروبوت للأطفال']],
+  [['/spoken-english', 'Spoken English', 'الإنجليزية'], ['/spoken-arabic', 'Spoken Arabic', 'العربية'], ['/german', 'German', 'الألمانية'], ['/spanish', 'Spanish', 'الإسبانية'], ['/french', 'French', 'الفرنسية'], ['/language-trainings', 'All language courses', 'جميع دورات اللغات']]
+];
 
 export default function Programs({ c }) {
-  const [activeIndex, setActiveIndex] = useState(0);
-  const hasSelectedProgram = useRef(false);
-  const sectionRef = useRef(null);
-  const tabsRef = useRef(null);
-  const touchStartX = useRef(null);
-
-  useEffect(() => {
-    if (hasSelectedProgram.current && tabsRef.current && window.innerWidth <= 860) {
-      const activeBtn = tabsRef.current.children[activeIndex];
-      if (activeBtn) {
-        // Only move the horizontal tab strip. scrollIntoView also moved the page on load.
-        const strip = tabsRef.current;
-        const left = activeBtn.offsetLeft - (strip.clientWidth - activeBtn.clientWidth) / 2;
-        strip.scrollTo({ left, behavior: 'smooth' });
-      }
-    }
-  }, [activeIndex]);
-
-  const selectCard = (index) => {
-    hasSelectedProgram.current = true;
-    setActiveIndex(index);
-  };
-
-  const handleTouchStart = (e) => {
-    touchStartX.current = e.touches[0].clientX;
-  };
-
-  const handleTouchEnd = (e) => {
-    if (touchStartX.current === null) return;
-    const diff = e.changedTouches[0].clientX - touchStartX.current;
-    if (Math.abs(diff) > 40) {
-      if (diff < 0) {
-        // Swiped left -> Next
-        selectCard((activeIndex + 1) % c.programs.length);
-      } else {
-        // Swiped right -> Prev
-        selectCard((activeIndex - 1 + c.programs.length) % c.programs.length);
-      }
-    }
-    touchStartX.current = null;
-  };
-
+  const { lang } = useLanguage();
+  const ar = lang === 'ar';
   return (
-    <section
-      ref={sectionRef}
-      className="nh-section nh-programs"
-      id="programs"
-      aria-labelledby="nh-programs-title"
-    >
+    <section id="programs" className="nh-section nh-flagships" aria-labelledby="nh-programs-title">
       <div className="nh-container">
-        {/* Header Block */}
         <div className="nh-section-heading nh-reveal">
-          <div>
-            <p className="nh-eyebrow">
-              <span className="nh-dot" aria-hidden="true" />
-              {c.programsEyebrow}
-            </p>
-            <h2 id="nh-programs-title">{c.programsTitle}</h2>
-          </div>
-          <p>{c.programsIntro}</p>
+          <h2 id="nh-programs-title">{ar ? 'برامجنا الرئيسية' : 'Our flagship training programs'}</h2>
+          <p>{ar ? 'اختر مسارك وتواصل معنا لمعرفة المواعيد والرسوم.' : 'Choose your learning path and enquire about upcoming batches and fees.'}</p>
         </div>
-
-        {/* Rail Carousel */}
-        <div className="nh-accordion-wrapper">
-          {/* Mobile Selector Pills */}
-          <div
-            className="nh-programs-mobile-tabs"
-            ref={tabsRef}
-            aria-label={c.programsTitle}
-          >
-            {c.programs.map(([title], i) => (
-              <button
-                key={title}
-                type="button"
-                aria-pressed={i === activeIndex}
-                className={`nh-program-tab-btn ${i === activeIndex ? 'is-active' : ''}`}
-                onClick={() => selectCard(i)}
-              >
-                <span className="tab-idx">0{i + 1}</span>
-                <span className="tab-name">{title.split(' ')[0]}</span>
-              </button>
-            ))}
-          </div>
-
-          {/* Accordion Sliver Rail Stage */}
-          <div
-            className="nh-accordion-stage"
-            onTouchStart={handleTouchStart}
-            onTouchEnd={handleTouchEnd}
-          >
-            <div className="nh-accordion-rail" role="region" aria-label="Course Programs Accordion Rail">
-              {c.programs.map(([title, body, tags, alt], i) => {
-                const isOpen = i === activeIndex;
-                const info = getProgramInfo(title);
-                return (
-                  <Link
-                    to={info.path}
-                    key={title}
-                    className={`nh-sliver nh-sliver-${i + 1}${isOpen ? ' is-open' : ''}`}
-                    onMouseEnter={() => {
-                      if (window.innerWidth > 860) setActiveIndex(i);
-                    }}
-                    onFocus={() => setActiveIndex(i)}
-                    onClick={() => selectCard(i)}
-                  >
-                    {/* Photo Background & Dark Scrim */}
-                    <div className="nh-sliver-bg">
-                      <img
-                          src={info.small}
-                          srcSet={`${info.small} 480w, ${info.full} 960w`}
-                          sizes="(max-width: 768px) 420px, 360px"
-                          alt={alt || title}
-                          width="480"
-                          height="436"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      <div className="nh-sliver-overlay" />
-                    </div>
-
-                    {/* Top Bar with Number & Arrow */}
-                    <div className="nh-sliver-top">
-                      <span className="nh-sliver-index">0{i + 1}</span>
-                      <span className="nh-sliver-arrow">
-                        <ArrowUpRight size={16} />
-                      </span>
-                    </div>
-
-                    {/* Title displayed when closed (horizontal on mobile, vertical pill on desktop) */}
-                    <div className="nh-sliver-vertical-title" aria-hidden="true">
-                      <span>{title}</span>
-                    </div>
-
-                    {/* Caption when card is open */}
-                    <div className="nh-sliver-caption">
-                      <div className="nh-sliver-tag">
-                        <span className="nh-sliver-tag-dot" />
-                        {tags}
-                      </div>
-                      <h3 className="nh-sliver-title">{title}</h3>
-                      <p className="nh-sliver-desc">{body}</p>
-                      <div className="nh-sliver-cta">
-                        <span>{c.programs[i][4] || c.discover}</span>
-                        <ArrowUpRight size={15} />
-                      </div>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Mobile Card Switcher Navigation */}
-          <div className="nh-programs-mobile-nav" aria-label="Program pagination">
-            <button
-              type="button"
-              className="nh-program-nav-btn prev"
-              onClick={() => selectCard((activeIndex - 1 + c.programs.length) % c.programs.length)}
-              aria-label={c.previousProgram || 'Previous program'}
-            >
-              <ChevronLeft size={18} />
-            </button>
-            <div className="nh-program-nav-dots">
-              {c.programs.map(([title], i) => (
-                <button
-                  key={title}
-                  type="button"
-                  className={`nh-program-dot ${i === activeIndex ? 'is-active' : ''}`}
-                  onClick={() => selectCard(i)}
-                  aria-label={`${c.view || 'View'} ${title}`}
-                />
-              ))}
-            </div>
-            <button
-              type="button"
-              className="nh-program-nav-btn next"
-              onClick={() => selectCard((activeIndex + 1) % c.programs.length)}
-              aria-label={c.nextProgram || 'Next program'}
-            >
-              <ChevronRight size={18} />
-            </button>
-          </div>
+        <div className="nh-flagship-grid">
+          {c.programs.map(([title, body], index) => {
+            const Icon = icons[index];
+            return (
+              <article className="nh-flagship-card" key={title}>
+                <div className="nh-flagship-icon" aria-hidden="true"><Icon size={43} strokeWidth={1.6} /></div>
+                <h3>{title}</h3>
+                <p>{body}</p>
+                <ul className="nh-flagship-links">
+                  {courses[index].map(([path, en, arLabel]) => (
+                    <li key={path}><Link to={path}><span>{ar ? arLabel : en}</span><ArrowUpRight size={17} aria-hidden="true" /></Link></li>
+                  ))}
+                </ul>
+              </article>
+            );
+          })}
+        </div>
+        <div className="nh-flagship-secondary">
+          <Link className="nh-flagship-button" to="/professional-certifications">{ar ? 'استكشف الدورات المهنية' : 'Explore Professional Training'} <ArrowUpRight size={18} aria-hidden="true" /></Link>
+          <Link className="nh-flagship-all" to="/courses">{ar ? 'عرض جميع الدورات' : 'View all courses'}</Link>
         </div>
       </div>
     </section>

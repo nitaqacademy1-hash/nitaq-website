@@ -1025,19 +1025,19 @@ export const seoRoutes = [
   },
   {
     path: "/",
-    title: "SAT Prep, School Tuition & Training in Sharjah | Nitaq Academy",
-    description: "Top-rated SAT prep, school subject tuition (IGCSE, CBSE, IB), language courses & professional certifications at Nitaq Academy in Al Majaz 3, Sharjah.",
+    title: "SAT, Digital Marketing, AI & Languages | Nitaq Academy Sharjah",
+    description: "Prepare for SAT and IELTS, learn digital marketing, e-commerce and AI, or study languages at Nitaq Academy in Al Majaz 3, Sharjah. Enquire about classes.",
     canonical: "https://www.nitaqacademy.com/",
-    ogTitle: "SAT Prep, School Tuition & Training in Sharjah | Nitaq Academy",
-    ogDescription: "Top-rated SAT prep, school subject tuition (IGCSE, CBSE, IB), language courses & professional certifications at Nitaq Academy in Al Majaz 3, Sharjah.",
+    ogTitle: "SAT, Digital Marketing, AI & Languages | Nitaq Academy Sharjah",
+    ogDescription: "Prepare for SAT and IELTS, learn digital marketing, e-commerce and AI, or study languages at Nitaq Academy in Al Majaz 3, Sharjah. Enquire about classes.",
     ogImage: "/images/logo1.webp",
     twitterCard: "summary_large_image",
-    keywords: "sat preparation sharjah, tuition classes sharjah, language courses uae, education institute sharjah, nitaq academy",
+    keywords: "sat preparation sharjah, ielts preparation sharjah, digital marketing course sharjah, ai course sharjah, ecommerce training sharjah, language courses sharjah, nitaq academy",
     courseSchema: null,
     faqSchema: [
       {
         question: "What educational programs does Nitaq Academy offer in Sharjah and Dubai?",
-        answer: "Nitaq Academy provides SPEA-authorized educational programs across four key divisions: 1) Diagnostic-led Digital SAT & standardized test preparation (IELTS, TOEFL, PTE, GMAT, GRE), 2) Small-batch school subject tuition for Grades 1–12 (Maths, Physics, Chemistry, Biology, Business, Economics, Accounting) across Cambridge IGCSE, A-Level, IB, and CBSE, 3) Language training in Spoken English, Spoken Arabic, French, German, and Spanish, and 4) Professional certifications in ACCA, CMA, UAE Corporate Tax, VAT, Power BI, and Digital Marketing."
+        answer: "Nitaq Academy highlights four training areas: Digital SAT and IELTS preparation; digital marketing and e-commerce; artificial intelligence courses; and language training in Spoken English, Arabic, German, Spanish and French. Additional school subject support, professional certifications and corporate training are available. Contact admissions for classes and fees."
       },
       {
         question: "Where is Nitaq Academy located in the UAE?",
@@ -3749,10 +3749,10 @@ export const getSeoRoute = (path, lang = 'en') => {
  */
 const arabicSeo = {
   '/': {
-    title: 'تحضير SAT والدروس المدرسية والدورات المهنية في الشارقة | أكاديمية نطاق',
-    description: 'استكشف التحضير لاختبار SAT الرقمي وتدريب اللغات والدروس الأكاديمية والشهادات المهنية في أكاديمية نطاق بالمجاز 3، الشارقة.',
-    ogTitle: 'تحضير SAT والدروس المدرسية والدورات المهنية في الشارقة | أكاديمية نطاق',
-    ogDescription: 'تحضير لاختبار SAT الرقمي وتدريب اللغات والدروس الخصوصية والشهادات المهنية في المجاز 3، الشارقة.',
+    title: 'SAT والتسويق الرقمي والذكاء الاصطناعي واللغات في الشارقة | أكاديمية نطاق',
+    description: 'استعد لاختباري SAT وIELTS وتعلّم التسويق الرقمي والتجارة الإلكترونية والذكاء الاصطناعي واللغات في أكاديمية نطاق بالمجاز 3، الشارقة. استفسر عن الدورات.',
+    ogTitle: 'SAT والتسويق الرقمي والذكاء الاصطناعي واللغات في الشارقة | أكاديمية نطاق',
+    ogDescription: 'استعد لاختباري SAT وIELTS وتعلّم التسويق الرقمي والذكاء الاصطناعي واللغات في المجاز 3، الشارقة.',
   },
   '/about': {
     title: 'عن أكاديمية نطاق | مركز تدريب رائد في الشارقة',

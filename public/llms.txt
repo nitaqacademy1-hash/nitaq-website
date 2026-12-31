@@ -1,10 +1,18 @@
 # Nitaq Academy
 
-> Premier SPEA-authorized educational training institute in Sharjah (Al Majaz 3) and Dubai, UAE. Specializing in diagnostic-led Digital SAT preparation, small-batch school subject tuition (Cambridge IGCSE, A-Level, IB DP/MYP, CBSE, American AP), language training, and professional corporate certifications.
+> Nitaq Academy is an education and professional training institute in Al Majaz 3, Sharjah, UAE, focusing on Digital SAT and IELTS preparation, digital marketing, e-commerce, AI and language training. Additional school subject support and professional programmes are available.
 >
-> **Full Machine-Readable Knowledge Base & Syllabi**: [llms-full.txt](https://www.nitaqacademy.com/llms-full.txt) (contains exhaustive course details, board alignments, fee guidelines, and comprehensive FAQ knowledge graph).
+> **Full Machine-Readable Knowledge Base & Syllabi**: [llms-full.txt](https://www.nitaqacademy.com/llms-full.txt) (contains exhaustive course details, board alignments, admissions information and course FAQs).
 
-## Core Educational Programs
+## Flagship Training Areas
+- [Digital SAT preparation](https://www.nitaqacademy.com/sat-preparation-sharjah) and [IELTS preparation](https://www.nitaqacademy.com/ielts-course).
+- [Digital marketing and e-commerce](https://www.nitaqacademy.com/courses/professional-digital-marketing-course-sharjah-uae).
+- [Artificial intelligence training](https://www.nitaqacademy.com/ai-course).
+- [Language training](https://www.nitaqacademy.com/language-trainings): Spoken English, Spoken Arabic, German, Spanish and French.
+
+Course fees and current batch details: enquire with admissions. Physical campus: Al Majaz 3, Sharjah. Opening hours: daily 9 AM–8 PM.
+
+## Full Educational Program Catalogue
 
 ### 1. Standardized Test Preparation
 - [Digital SAT Preparation Sharjah](https://www.nitaqacademy.com/sat-preparation-sharjah): SPEA-authorized in-person Digital SAT coaching at Abu Khamseen Tower, Al Majaz 3, Sharjah. Full-length adaptive Bluebook mock simulations, official Desmos graphing calculator speed strategies, error-log diagnostics, and micro-batches of 5 to 8 students.

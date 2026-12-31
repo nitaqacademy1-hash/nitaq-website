@@ -1,8 +1,19 @@
-import { Check, ScanLine, ArrowUpRight } from 'lucide-react';
+import { Check, ArrowUpRight, GraduationCap, ShoppingCart, BrainCircuit, Languages } from 'lucide-react';
+import { Link } from '../../i18n/Link';
+import { useLanguage } from '../../i18n/context';
+
+const heroTracks = [
+  ['/sat-preparation-sharjah', GraduationCap],
+  ['/courses/professional-digital-marketing-course-sharjah-uae', ShoppingCart],
+  ['/ai-course', BrainCircuit],
+  ['/language-trainings', Languages],
+];
 import Actions from './Actions';
 import WarpGridCanvas from './WarpGridCanvas';
 
 export default function ScrollStory({ c }) {
+  const { lang } = useLanguage();
+  const isAr = lang === 'ar';
   return (
     <section className="nh-story" aria-labelledby="nh-hero-title">
       {/* Clean ambient hero atmosphere with soft gradient */}
@@ -54,72 +65,40 @@ export default function ScrollStory({ c }) {
             ))}
           </ul>
 
-          {/* Stats */}
-          <div className="nh-hero-stats" aria-label="Academy highlights">
-            <div className="nh-hero-stat">
-              <strong>{c.highlights[0][0]}</strong>
-              <span>{c.highlights[0][1]}</span>
-            </div>
-            <div className="nh-stat-divider" aria-hidden="true" />
-            <div className="nh-hero-stat">
-              <strong>{c.highlights[1][0]}</strong>
-              <span>{c.highlights[1][1]}</span>
-            </div>
-            <div className="nh-stat-divider" aria-hidden="true" />
-            <div className="nh-hero-stat">
-              <strong>{c.highlights[2][0]}</strong>
-              <span>{c.highlights[2][1]}</span>
-            </div>
+          <div className="nh-hero-track-grid" aria-label={isAr ? 'برامجنا الرئيسية' : 'Featured courses'}>
+            {c.highlights.map(([title, subtitle], index) => {
+              const [path, Icon] = heroTracks[index];
+              return <Link to={path} className="nh-hero-track" key={path}>
+                <Icon className="nh-hero-track-icon" size={22} aria-hidden="true" />
+                <span><strong>{title}</strong><small>{subtitle}</small></span>
+                <ArrowUpRight size={14} className="nh-track-arrow" aria-hidden="true" />
+              </Link>;
+            })}
           </div>
         </div>
 
-        {/* ── Right: Visual ── */}
-        <div className="nh-hero-visual">
-          {/* Main image */}
-          <div className="nh-hero-image-wrap">
-            <img
-              src="/nitaq/hero/student-desk-800.webp"
-              srcSet="/nitaq/hero/student-desk-480.webp 480w, /nitaq/hero/student-desk-800.webp 800w, /nitaq/hero/student-desk.webp 1376w"
-              sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1200px) 46vw, 600px"
-              width="800"
-              height="446"
-              fetchPriority="high"
-              loading="eager"
-              decoding="async"
-              alt={c.studentAlt || "Nitaq Academy students learning in modern micro-batch classroom"}
-              onError={e => {
-                if (!e.currentTarget.dataset.fb) {
-                  e.currentTarget.dataset.fb = '1';
-                  e.currentTarget.src = '/nitaq/hero/student.webp';
-                }
-              }}
-            />
-            <div className="nh-hero-shade" aria-hidden="true" />
-          </div>
-
-          {/* Floating badge card */}
-          <div className="nh-hero-float-badge nh-float" aria-hidden="true">
-            <div className="nh-card-icon">
-              <ScanLine size={18} />
+        <div className="nh-journey-visual">
+          <figure className="nh-journey-card">
+            <div className="nh-journey-art">
+              <img
+                src="/nitaq/hero/learning-to-career.webp"
+                alt={isAr ? 'صورة توضيحية لطالبين يتعلمان، مع مشاهد تطلعية للتخرج والعمل المهني' : 'Illustration of two learners collaborating, with aspirational graduation and professional career scenes'}
+                width="1120" height="840" loading="eager" fetchPriority="high" decoding="async"
+              />
+              <div className="nh-journey-art-shade" aria-hidden="true" />
+              <div className="nh-journey-floating" aria-hidden="true">
+                <GraduationCap size={22} /><ShoppingCart size={22} /><BrainCircuit size={22} /><Languages size={22} />
+              </div>
             </div>
-            <div>
-              <small>01 / {c.diagnostic}</small>
-              <strong>{c.strengths}</strong>
-              <span>
-                <Check size={11} />
-                {c.focus}
-              </span>
-            </div>
-          </div>
-
-          {/* Caption */}
-          <div className="nh-hero-caption">
-            <span className="nh-dot" />
-            {c.start}
-            <a className="nh-hero-caption-link" href="#programs">
-              {c.view} <ArrowUpRight size={12} />
-            </a>
-          </div>
+            <figcaption className="nh-journey-caption">
+              <div className="nh-journey-steps">
+                <span>{isAr ? 'تعلّم' : 'Learn'}</span><ArrowUpRight size={16} aria-hidden="true" />
+                <span>{isAr ? 'طبّق' : 'Apply'}</span><ArrowUpRight size={16} aria-hidden="true" />
+                <span>{isAr ? 'تطوّر' : 'Grow'}</span>
+              </div>
+              <small>{isAr ? 'رحلة تعلّم نحو المستقبل · صورة توضيحية' : 'Your learning journey · illustrative image'}</small>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

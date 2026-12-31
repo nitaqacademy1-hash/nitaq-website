@@ -4,28 +4,23 @@ const item = (path, en, ar) => ({ path, label: { en, ar } });
 
 export const primaryNavigation = [
   {
-    id: 'sat', path: '/sat-preparation-sharjah', label: { en: 'SAT Preparation', ar: 'التحضير لاختبار SAT' },
+    id: 'sat', path: '/sat-preparation-sharjah', label: { en: 'SAT & IELTS', ar: 'SAT وIELTS' },
     groups: [{ label: { en: 'Start here', ar: 'ابدأ هنا' }, links: [
       item('/sat/diagnostic', 'Free SAT diagnostic', 'تقييم SAT المجاني'),
+      item('/ielts-course', 'IELTS preparation', 'التحضير لاختبار IELTS'),
       item('/sat-preparation-dubai', 'SAT preparation in Dubai', 'التحضير لاختبار SAT في دبي')
     ] }]
   },
   {
-    id: 'tuition', path: '/academic-excellence', label: { en: 'School Tuition', ar: 'الدروس المدرسية' },
-    groups: [
-      { label: { en: 'By curriculum', ar: 'حسب المنهج' }, links: [item('/academic-excellence', 'IGCSE, A-Level, IB & CBSE', 'IGCSE و A-Level و IB و CBSE')] },
-      { label: { en: 'By subject', ar: 'حسب المادة' }, links: [
-        item('/maths-tuition-sharjah', 'Mathematics', 'الرياضيات'), item('/science-tuition-sharjah', 'Science', 'العلوم'),
-        item('/physics-tuition-sharjah', 'Physics', 'الفيزياء'), item('/chemistry-tuition-sharjah', 'Chemistry', 'الكيمياء'),
-        item('/biology-tuition-sharjah', 'Biology', 'الأحياء'), item('/english-tuition-sharjah', 'English', 'اللغة الإنجليزية'),
-        item('/business-studies-tuition-sharjah', 'Business Studies', 'دراسات الأعمال'),
-        item('/accountancy-tuition-sharjah', 'Accountancy', 'المحاسبة'), item('/economics-tuition-sharjah', 'Economics', 'الاقتصاد'),
-        item('/social-science-tuition-sharjah', 'Social Science', 'العلوم الاجتماعية')
-      ] }
-    ]
+    id: 'digital', path: '/courses/professional-digital-marketing-course-sharjah-uae', label: { en: 'Digital Marketing & AI', ar: 'التسويق الرقمي والذكاء الاصطناعي' },
+    groups: [{ label: { en: 'Digital skills', ar: 'المهارات الرقمية' }, links: [
+      item('/courses/professional-digital-marketing-course-sharjah-uae', 'Digital Marketing & E-commerce', 'التسويق الرقمي والتجارة الإلكترونية'),
+      item('/ai-course', 'Artificial Intelligence', 'الذكاء الاصطناعي'),
+      item('/ai-robotics-kids', 'AI & Robotics for Kids', 'الذكاء الاصطناعي والروبوت للأطفال')
+    ] }]
   },
   {
-    id: 'languages', path: '/language-trainings', label: { en: 'Languages & Test Prep', ar: 'اللغات واختبارات اللغة' },
+    id: 'languages', path: '/language-trainings', label: { en: 'Language Training', ar: 'تدريب اللغات' },
     groups: [
       { label: { en: 'Language courses', ar: 'دورات اللغات' }, links: [
         item('/spoken-english', 'English', 'الإنجليزية'), item('/spoken-arabic', 'Arabic', 'العربية'),
@@ -60,7 +55,7 @@ export const primaryNavigation = [
       { label: { en: 'Other preparation', ar: 'اختبارات وبرامج أخرى' }, links: [
         item('/gmat-preparation', 'GMAT', 'GMAT'), item('/gre-preparation', 'GRE', 'GRE'),
         item('/foundation-jee-neet', 'JEE / NEET Foundation', 'التأسيس JEE / NEET'),
-        item('/test-preparations', 'All test preparation', 'جميع اختبارات القبول'), item('/courses', 'All courses', 'جميع الدورات')
+        item('/test-preparations', 'All test preparation', 'جميع اختبارات القبول'), item('/academic-excellence', 'School subject support', 'الدعم الدراسي'), item('/courses', 'All courses', 'جميع الدورات')
       ] }
     ]
   },

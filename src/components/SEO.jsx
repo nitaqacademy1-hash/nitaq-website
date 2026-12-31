@@ -52,8 +52,8 @@ const SEO = ({ title, description, faqSchema, ogTitle, ogDescription, ogImage, n
       legalName: 'Nitaq Supportive Education Services LLC',
       url: `${SITE_URL}/`,
       description: isAr
-        ? 'أكاديمية نطاق للتدريب والتعليم في الشارقة (المجاز 3) ودبي - معهد معتمد من هيئة الشارقة للتعليم الخاص (SPEA) لتحضير اختبارات SAT الرقمية، دروس تقوية المناهج المدرسية، دورات اللغات والشهادات المهنية.'
-        : 'SPEA-authorized educational training institute in Sharjah (Al Majaz 3) and Dubai, UAE. Specializing in diagnostic-led Digital SAT preparation, small-batch school subject tuition (IGCSE, A-Level, IB, CBSE), language training, and professional corporate certifications.',
+        ? 'أكاديمية نطاق مركز تدريب وتعليم في المجاز 3، الشارقة، متخصص في التحضير لاختباري SAT وIELTS والتسويق الرقمي والتجارة الإلكترونية والذكاء الاصطناعي وتدريب اللغات، مع برامج مهنية وأكاديمية إضافية.'
+        : 'Educational training institute in Al Majaz 3, Sharjah, UAE, specializing in Digital SAT and IELTS preparation, digital marketing, e-commerce, artificial intelligence and language training. Additional professional and academic programmes are available.',
       logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/logo1.webp` },
       telephone: '+971527569908',
       email: 'info@nitaqacademy.com',
@@ -91,6 +91,8 @@ const SEO = ({ title, description, faqSchema, ogTitle, ogDescription, ogImage, n
       ],
       knowsAbout: [
         'Digital SAT Preparation',
+        'Digital Marketing and E-commerce Training',
+        'Artificial Intelligence Training',
         'Desmos Graphing Calculator Speed Strategies',
         'College Board Bluebook Adaptive Testing',
         'Cambridge IGCSE Tuition',
@@ -133,6 +135,10 @@ const SEO = ({ title, description, faqSchema, ogTitle, ogDescription, ogImage, n
         itemListElement: [
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Digital SAT Preparation Sharjah & Dubai' }, url: `${SITE_URL}/sat-preparation-sharjah` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Free Digital SAT Diagnostic Assessment' }, url: `${SITE_URL}/sat/diagnostic` },
+          { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'IELTS Academic & General Preparation' }, url: `${SITE_URL}/ielts-course` },
+          { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Digital Marketing and E-commerce Training' }, url: `${SITE_URL}/courses/professional-digital-marketing-course-sharjah-uae` },
+          { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Artificial Intelligence Training' }, url: `${SITE_URL}/ai-course` },
+          { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Language Training (English, Arabic, French, German, Spanish)' }, url: `${SITE_URL}/language-trainings` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'School Subject Tuition (IGCSE, A-Level, IB, CBSE)' }, url: `${SITE_URL}/academic-excellence` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Mathematics Tuition Sharjah (IGCSE, A-Level, IB, CBSE)' }, url: `${SITE_URL}/maths-tuition-sharjah` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Science Tuition (Physics, Chemistry, Biology)' }, url: `${SITE_URL}/science-tuition-sharjah` },
@@ -142,9 +148,7 @@ const SEO = ({ title, description, faqSchema, ogTitle, ogDescription, ogImage, n
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Business Studies Tuition Sharjah' }, url: `${SITE_URL}/business-studies-tuition-sharjah` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Accountancy Tuition Sharjah' }, url: `${SITE_URL}/accountancy-tuition-sharjah` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'English Tuition Sharjah' }, url: `${SITE_URL}/english-tuition-sharjah` },
-          { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Language Training (English, Arabic, French, German, Spanish)' }, url: `${SITE_URL}/language-trainings` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Spoken English Course Sharjah' }, url: `${SITE_URL}/spoken-english` },
-          { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'IELTS Academic & General Preparation' }, url: `${SITE_URL}/ielts-course` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'TOEFL iBT Preparation Course' }, url: `${SITE_URL}/toefl-course` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'PTE Academic Preparation Course' }, url: `${SITE_URL}/pte-course` },
           { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'GMAT Focus Edition Preparation' }, url: `${SITE_URL}/gmat-preparation` },
