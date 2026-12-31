@@ -6,7 +6,7 @@ import { primaryNavigation, navigationLabel } from '../data/siteNavigation';
 
 const labels = {
   en: {
-    tagline: 'Focused preparation, language learning and subject support in Al Majaz 3, Sharjah.',
+    tagline: 'SAT preparation, digital marketing, AI and language training in Al Majaz 3, Sharjah.',
     sat: 'SAT & Test Prep',
     languages: 'Language Training',
     tuition: 'Subject Tuition',
@@ -64,7 +64,7 @@ const labels = {
     mobile: 'Mob: +971 52 756 9908'
   },
   ar: {
-    tagline: 'تحضير مركّز وتعلم لغات ودعم أكاديمي في المجاز 3، الشارقة.',
+    tagline: 'التحضير لاختبار SAT والتسويق الرقمي والذكاء الاصطناعي وتدريب اللغات في المجاز 3، الشارقة.',
     sat: 'التحضير لاختبار SAT والاختبارات',
     languages: 'تدريب اللغات',
     tuition: 'الدروس الأكاديمية والتقوية',

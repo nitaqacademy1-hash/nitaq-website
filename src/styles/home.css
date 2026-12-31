@@ -3587,3 +3587,25 @@
   .nitaq-home .nh-program-tab-btn { min-height: 44px; font-size: 13px; }
   .nitaq-home .nh-trusted-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Flagship programme cards: lightweight motion, no stock imagery. */
+.nh-flagships .nh-flagship-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.25rem; margin-top:2rem; }
+.nh-flagships .nh-flagship-card { display:flex; flex-direction:column; min-width:0; padding:clamp(1.25rem,2.5vw,2rem); border:1px solid #d5e2da; border-radius:22px; background:#fff; color:#173f31; box-shadow:0 8px 25px rgba(19,65,45,.06); }
+.nh-flagships .nh-flagship-icon { display:grid; place-items:center; width:76px; height:76px; border-radius:22px; background:#eaf5ed; color:#176449; margin-bottom:1.4rem; }
+.nh-flagships .nh-flagship-icon svg { animation:nh-flagship-float 4s ease-in-out infinite; }
+.nh-flagships .nh-flagship-card:nth-child(2) .nh-flagship-icon svg { animation-delay:.55s; }
+.nh-flagships .nh-flagship-card:nth-child(3) .nh-flagship-icon svg { animation-delay:1.1s; }
+@keyframes nh-flagship-float { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-5px)} }
+.nh-flagships .nh-flagship-card h3 { font-size:clamp(1.35rem,2vw,1.75rem); line-height:1.3; margin:0 0 .6rem; }
+.nh-flagships .nh-flagship-card p { line-height:1.65; color:#4d655a; margin:0 0 1.2rem; font-size:1rem; }
+.nh-flagships .nh-flagship-links { list-style:none; padding:0; margin:0; margin-top:auto; }
+.nh-flagships .nh-flagship-links li { border-top:1px solid #e5eee7; }
+.nh-flagships .nh-flagship-links a { display:flex; align-items:center; justify-content:space-between; gap:.6rem; padding:.75rem 0; color:#176449; font-weight:650; line-height:1.35; text-decoration:none; }
+.nh-flagships .nh-flagship-links a:hover { text-decoration:underline; }
+.nh-flagships .nh-flagship-links a svg { flex-shrink:0; }
+.nh-flagships .nh-flagship-secondary { display:flex; justify-content:center; flex-wrap:wrap; align-items:center; gap:1rem 1.75rem; margin-top:2rem; }
+.nh-flagships .nh-flagship-button { display:inline-flex; gap:.7rem; align-items:center; justify-content:center; border-radius:12px; padding:.9rem 1.35rem; background:#176449; color:#fff; font-weight:700; text-decoration:none; }
+.nh-flagships .nh-flagship-all { color:#176449; font-weight:650; text-decoration:underline; }
+.nh-flagships a:focus-visible { outline:3px solid #16845b; outline-offset:4px; }
+@media(max-width:850px) { .nh-flagships .nh-flagship-grid { grid-template-columns:1fr; } }
+@media(prefers-reduced-motion:reduce) { .nh-flagships .nh-flagship-icon svg { animation:none; } }
