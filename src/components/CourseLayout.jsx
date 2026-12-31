@@ -3,7 +3,7 @@ import { Link } from '../i18n/Link';
 import { useLanguage } from '../i18n/context';
 import { trackEvent, ANALYTICS_EVENTS } from '../utils/analytics';
 import { 
-  BookOpen, Award, CheckCircle, Clock, Calendar, 
+  BookOpen, Award, CheckCircle, Clock, 
   Monitor, Laptop, Sparkles, Target, ShieldCheck, 
   TrendingUp, Users, FileText 
 } from 'lucide-react';
@@ -749,13 +749,6 @@ const CourseLayout = ({
           <div className="sat-hero-content">
             <div className="sat-hero-eyebrow">
               {effectiveEyebrow}
-            </div>
-
-            <div className="sat-hero-updated-pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.8rem', color: '#166534', background: '#dcfce7', padding: '4px 12px', borderRadius: '100px', fontWeight: 700, margin: '6px 0 14px', width: 'fit-content', border: '1px solid #bbf7d0' }}>
-              <Calendar size={13} />
-              <time dateTime="2026-10-21">
-                {isAr ? 'محدث للعام الأكاديمي 2026–2027 (أكتوبر 2026)' : 'Updated: October 2026 • 2026–2027 Academic Session'}
-              </time>
             </div>
 
             <h1 className="sat-hero-heading">
