@@ -3,7 +3,6 @@ export const contact = { phone: '+971527569908', mobile: '+971527569908', email:
 export const homeCopy = {
   en: {
     eyebrow: 'EDUCATION & TRAINING IN AL MAJAZ 3, SHARJAH', title: ['Build your skills.', 'Grow your future.'],
-    lastUpdated: 'Updated: October 2026 • 2026–2027 Academic Year',
     intro: 'Prepare for SAT & IELTS, learn digital marketing and e-commerce, explore artificial intelligence courses or develop language skills at Nitaq Academy in Al Majaz 3, Sharjah.',
     explore: 'Explore Our Programs', admissions: 'Speak with Admissions', call: 'Call Admissions', book: 'Start Free SAT Diagnostic', view: 'View Programs',
     trust: ['Diagnostic-led guidance', 'Experienced tutors', 'Small-group learning'],
@@ -111,7 +110,6 @@ export const homeCopy = {
   },
   ar: {
     eyebrow: 'التعليم والتدريب المهني في المجاز 3، الشارقة', title: ['طوّر مهاراتك.', 'وانطلق نحو مستقبلك.'],
-    lastUpdated: 'آخر تحديث: أكتوبر 2026 • العام الأكاديمي 2026–2027',
     intro: 'استعد لاختباري SAT وIELTS، وتعلّم التسويق الرقمي والتجارة الإلكترونية، واستكشف دورات الذكاء الاصطناعي أو طوّر مهاراتك اللغوية في أكاديمية نطاق بالمجاز 3، الشارقة.',
     explore: 'استكشف برامجنا', admissions: 'تحدث مع القبول', call: 'اتصل بالقبول', book: 'ابدأ تقييم SAT المجاني', view: 'عرض البرامج', trust: ['إرشاد يبدأ بالتقييم', 'مدرسون ذوو خبرة', 'مجموعات صغيرة'], highlights: [['SAT وIELTS', 'التحضير للاختبارات'], ['التسويق الرقمي والتجارة الإلكترونية', 'مهارات الأعمال الرقمية'], ['دورات الذكاء الاصطناعي', 'الذكاء الاصطناعي'], ['تدريب اللغات', 'الإنجليزية والعربية والألمانية وغيرها']],
     journey: 'من الإمكانات إلى التقدّم', scroll: 'مرّر للاستكشاف', skip: 'انتقل إلى البرامج', start: 'فصلك القادم يبدأ هنا.',
