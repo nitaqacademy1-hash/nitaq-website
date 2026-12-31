@@ -3659,3 +3659,24 @@
 }
 @media(max-width:380px) { .nitaq-home .nh-hero-track-grid {grid-template-columns:1fr} .nh-flagships .nh-flagship-card:last-child .nh-flagship-links {grid-template-columns:1fr} }
 @media(prefers-reduced-motion:reduce) { .nitaq-home .nh-growth-orbit,.nitaq-home .nh-growth-bars span {animation:none!important} }
+
+/* Campaign-inspired, responsive hero artwork. Motion is decorative and reduced
+   motion preferences preserve a stable image. */
+.nitaq-home .nh-journey-visual {min-width:0;width:100%;align-self:center;position:relative}
+.nitaq-home .nh-journey-card {margin:0;overflow:hidden;border-radius:30px;border:1px solid rgba(186,231,173,.28);background:#0d3221;box-shadow:0 28px 72px rgba(4,25,12,.4)}
+.nitaq-home .nh-journey-art {position:relative;overflow:hidden;aspect-ratio:4/3;isolation:isolate;background:#0d3221}
+.nitaq-home .nh-journey-art img {display:block;width:100%;height:100%;object-fit:cover;object-position:center;animation:nh-journey-pan 18s ease-in-out infinite alternate;transform-origin:54% 48%}
+@keyframes nh-journey-pan {0%{transform:scale(1.015) translate(0,0)}100%{transform:scale(1.055) translate(-.8%,.5%)}}
+.nitaq-home .nh-journey-art-shade {position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,35,23,.55),transparent 29%);pointer-events:none}
+.nitaq-home .nh-journey-floating {position:absolute;display:flex;gap:8px;inset-inline-start:18px;bottom:16px;align-items:center}
+.nitaq-home .nh-journey-floating svg {width:42px;height:42px;padding:10px;box-sizing:border-box;border-radius:12px;background:rgba(231,249,217,.93);color:#18583a;box-shadow:0 5px 20px rgba(5,23,13,.3);animation:nh-journey-icon-float 4.8s ease-in-out infinite}
+.nitaq-home .nh-journey-floating svg:nth-child(2) {animation-delay:.3s}
+.nitaq-home .nh-journey-floating svg:nth-child(3) {animation-delay:.6s}
+.nitaq-home .nh-journey-floating svg:nth-child(4) {animation-delay:.9s}
+@keyframes nh-journey-icon-float {0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.nitaq-home .nh-journey-caption {padding:16px 24px 19px;background:linear-gradient(100deg,#0e3825,#174d31);border-top:1px solid rgba(211,244,191,.15);color:#e1f3d5}
+.nitaq-home .nh-journey-steps {display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:clamp(17px,1.9vw,25px);font-weight:650;letter-spacing:-.025em}
+.nitaq-home .nh-journey-steps svg {color:#a4d66e;flex-shrink:0}
+.nitaq-home .nh-journey-caption small {display:block;margin-top:8px;font-size:11px;color:#c0d8c0}
+@media(max-width:767px){.nitaq-home .nh-journey-card{border-radius:19px}.nitaq-home .nh-journey-caption{padding:13px 17px}.nitaq-home .nh-journey-floating{gap:6px;bottom:12px;inset-inline-start:12px}.nitaq-home .nh-journey-floating svg{width:34px;height:34px;padding:8px;border-radius:9px}}
+@media(prefers-reduced-motion:reduce){.nitaq-home .nh-journey-art img,.nitaq-home .nh-journey-floating svg{animation:none!important}}

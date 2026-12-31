@@ -1,4 +1,4 @@
-import { Check, ArrowUpRight, GraduationCap, ShoppingCart, BrainCircuit, Languages, TrendingUp } from 'lucide-react';
+import { Check, ArrowUpRight, GraduationCap, ShoppingCart, BrainCircuit, Languages } from 'lucide-react';
 import { Link } from '../../i18n/Link';
 import { useLanguage } from '../../i18n/context';
 
@@ -77,29 +77,28 @@ export default function ScrollStory({ c }) {
           </div>
         </div>
 
-        <div className="nh-growth-visual">
-          <div className="nh-growth-card">
-            <div className="nh-growth-top">
-              <div><TrendingUp size={23} aria-hidden="true" /><span>{isAr ? 'مسارك نحو التطور' : 'Your learning journey'}</span></div>
-              <span className="nh-growth-signal" aria-hidden="true" />
-            </div>
-            <div className="nh-growth-stage" aria-hidden="true">
-              <div className="nh-growth-grid" />
-              <div className="nh-growth-bars">
-                {[24, 38, 52, 70, 91].map((height, i) => <span key={i} style={{ '--growth-height': height + '%', '--growth-delay': i * 0.18 + 's' }} />)}
+        <div className="nh-journey-visual">
+          <figure className="nh-journey-card">
+            <div className="nh-journey-art">
+              <img
+                src="/nitaq/hero/learning-to-career.webp"
+                alt={isAr ? 'صورة توضيحية لطالبين يتعلمان، مع مشاهد تطلعية للتخرج والعمل المهني' : 'Illustration of two learners collaborating, with aspirational graduation and professional career scenes'}
+                width="1120" height="840" loading="eager" fetchPriority="high" decoding="async"
+              />
+              <div className="nh-journey-art-shade" aria-hidden="true" />
+              <div className="nh-journey-floating" aria-hidden="true">
+                <GraduationCap size={22} /><ShoppingCart size={22} /><BrainCircuit size={22} /><Languages size={22} />
               </div>
-              <div className="nh-growth-orbit nh-growth-orbit-one"><GraduationCap size={30}/></div>
-              <div className="nh-growth-orbit nh-growth-orbit-two"><ShoppingCart size={28}/></div>
-              <div className="nh-growth-orbit nh-growth-orbit-three"><BrainCircuit size={30}/></div>
-              <div className="nh-growth-orbit nh-growth-orbit-four"><Languages size={28}/></div>
             </div>
-            <div className="nh-growth-steps">
-              <span>{isAr ? 'تعلّم' : 'Learn'}</span><ArrowUpRight size={16} aria-hidden="true"/>
-              <span>{isAr ? 'طبّق' : 'Apply'}</span><ArrowUpRight size={16} aria-hidden="true"/>
-              <span>{isAr ? 'تطوّر' : 'Grow'}</span>
-            </div>
-            <p className="nh-growth-note">{isAr ? 'رسم توضيحي لرحلة التعلّم' : 'Illustrative learning journey'}</p>
-          </div>
+            <figcaption className="nh-journey-caption">
+              <div className="nh-journey-steps">
+                <span>{isAr ? 'تعلّم' : 'Learn'}</span><ArrowUpRight size={16} aria-hidden="true" />
+                <span>{isAr ? 'طبّق' : 'Apply'}</span><ArrowUpRight size={16} aria-hidden="true" />
+                <span>{isAr ? 'تطوّر' : 'Grow'}</span>
+              </div>
+              <small>{isAr ? 'رحلة تعلّم نحو المستقبل · صورة توضيحية' : 'Your learning journey · illustrative image'}</small>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
