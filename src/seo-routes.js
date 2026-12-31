@@ -1025,10 +1025,10 @@ export const seoRoutes = [
   },
   {
     path: "/",
-    title: "SAT, Digital Marketing & AI, Language Courses Sharjah | Nitaq Academy",
+    title: "SAT, Digital Marketing, AI & Languages | Nitaq Academy Sharjah",
     description: "Prepare for SAT and IELTS, learn digital marketing, e-commerce and AI, or study languages at Nitaq Academy in Al Majaz 3, Sharjah. Enquire about classes.",
     canonical: "https://www.nitaqacademy.com/",
-    ogTitle: "SAT, Digital Marketing & AI, Language Courses Sharjah | Nitaq Academy",
+    ogTitle: "SAT, Digital Marketing, AI & Languages | Nitaq Academy Sharjah",
     ogDescription: "Prepare for SAT and IELTS, learn digital marketing, e-commerce and AI, or study languages at Nitaq Academy in Al Majaz 3, Sharjah. Enquire about classes.",
     ogImage: "/images/logo1.webp",
     twitterCard: "summary_large_image",
@@ -1037,7 +1037,7 @@ export const seoRoutes = [
     faqSchema: [
       {
         question: "What educational programs does Nitaq Academy offer in Sharjah and Dubai?",
-        answer: "Nitaq Academy focuses on three flagship training divisions: Digital SAT and IELTS preparation; digital marketing, e-commerce and artificial intelligence; and language training in Spoken English, Arabic, German, Spanish and French. Additional school subject support, professional certifications and corporate training are available. Contact admissions for classes and fees."
+        answer: "Nitaq Academy highlights four training areas: Digital SAT and IELTS preparation; digital marketing and e-commerce; artificial intelligence courses; and language training in Spoken English, Arabic, German, Spanish and French. Additional school subject support, professional certifications and corporate training are available. Contact admissions for classes and fees."
       },
       {
         question: "Where is Nitaq Academy located in the UAE?",

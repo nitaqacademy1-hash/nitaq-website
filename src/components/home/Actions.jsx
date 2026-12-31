@@ -5,8 +5,8 @@ import { trackEvent, ANALYTICS_EVENTS } from '../../utils/analytics';
 export default function Actions({ c, diagnostic = false }) {
   const isAr = c?.explore?.includes('استكشف') || c?.admissions?.includes('القبول');
   const waMsg = isAr
-    ? 'مرحباً أكاديمية نطاق، أود الاستفسار عن برامج التحضير لاختبار SAT والدروس الأكاديمية واللغات في الشارقة.'
-    : 'Hello Nitaq Academy, I would like to enquire about SAT preparation, Subject Tuition, and Courses in Sharjah.';
+    ? 'مرحباً أكاديمية نطاق، أود الاستفسار عن برامج التحضير لاختباري SAT وIELTS والتسويق الرقمي والتجارة الإلكترونية ودورات الذكاء الاصطناعي واللغات في الشارقة.'
+    : 'Hello Nitaq Academy, I would like to enquire about SAT & IELTS preparation, Digital Marketing & E-commerce, AI courses or Language Training in Sharjah.';
 
   return (
     <div className="nh-actions">

@@ -1,11 +1,12 @@
-import { GraduationCap, BrainCircuit, Languages, ArrowUpRight } from 'lucide-react';
+import { GraduationCap, ShoppingCart, BrainCircuit, Languages, ArrowUpRight } from 'lucide-react';
 import { Link } from '../../i18n/Link';
 import { useLanguage } from '../../i18n/context';
 
-const icons = [GraduationCap, BrainCircuit, Languages];
+const icons = [GraduationCap, ShoppingCart, BrainCircuit, Languages];
 const courses = [
   [['/sat-preparation-sharjah', 'Digital SAT', 'SAT الرقمي'], ['/ielts-course', 'IELTS', 'IELTS']],
-  [['/courses/professional-digital-marketing-course-sharjah-uae', 'Digital Marketing & E-commerce', 'التسويق الرقمي والتجارة الإلكترونية'], ['/ai-course', 'Artificial Intelligence', 'الذكاء الاصطناعي']],
+  [['/courses/professional-digital-marketing-course-sharjah-uae', 'Digital Marketing & E-commerce', 'التسويق الرقمي والتجارة الإلكترونية']],
+  [['/ai-course', 'Artificial Intelligence', 'الذكاء الاصطناعي'], ['/ai-robotics-kids', 'AI & Robotics for Kids', 'الذكاء الاصطناعي والروبوت للأطفال']],
   [['/spoken-english', 'Spoken English', 'الإنجليزية'], ['/spoken-arabic', 'Spoken Arabic', 'العربية'], ['/german', 'German', 'الألمانية'], ['/spanish', 'Spanish', 'الإسبانية'], ['/french', 'French', 'الفرنسية'], ['/language-trainings', 'All language courses', 'جميع دورات اللغات']]
 ];
 
